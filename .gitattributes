@@ -1,0 +1,2 @@
+# Keep every file byte for byte, so the sha256 hashes in MANIFEST.csv stay right.
+* -text
