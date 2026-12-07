@@ -1,0 +1,8 @@
+id,figure,value,unit,period,source
+sars,"South African coal to Israel, from customs data (SARS) and ship tracking, quoted from the SA BDS Coalition report Fuelling Genocide",2990000,"tonnes, at least",Oct 2023 - Dec 2025,"Black Gold, Red Hands (PICS and Disrupt Power, April 2026), p. 5 and p. 17"
+share,Israel's share of South Africa's coal exports,1-3,"percent, approximately",not stated,"Black Gold, Red Hands (PICS and Disrupt Power, April 2026), p. 13"
+ships,South African coal in at least eight shipments on vessels that used 'false destinations',751000,"tonnes, about",Oct 2023 - Feb 2026,"Black Gold, Red Hands (PICS and Disrupt Power, April 2026), p. 13"
+dane_same_month,"Coal that Colombia declared in August 2025: part that was shipped in August, by value",15.7,percent,Aug 2025,"DANE, export bulletin for August 2025, https://www.dane.gov.co/files/operaciones/EXPORTACIONES/bol-EXPORTACIONES-ago2025.pdf, p. 14"
+dane_earlier,"The same: part that was shipped in earlier months (60.4 in July, 5.8 in June, 18.0 before June)",84.2,percent,Aug 2025,"DANE, export bulletin for August 2025, https://www.dane.gov.co/files/operaciones/EXPORTACIONES/bol-EXPORTACIONES-ago2025.pdf, p. 14"
+decree_tonnes,"Drop in Colombia's exports to Israel, written as '1363 toneladas' (it fits only as thousand tonnes)",1363,as written,2024 to 2025,"Decree 1514 of 2026, https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1514_2026.htm"
+decree_value,The same drop in value,140.7,million US dollars,2024 to 2025,"Decree 1514 of 2026, https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1514_2026.htm"
