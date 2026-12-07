@@ -1,0 +1,8 @@
+step,rows,tonnes
+rows downloaded (main dataset),5120,958510225.0
+"left out: 'World' rows, which are totals",176,
+"rows kept: one per exporter, month and destination",4944,958510225.0
+"flagged, kept: no weight reported",35,0.0
+"flagged, kept: weight estimated by UN Comtrade",14,5658013.0
+"flagged, kept: price far from the year's median",660,822320.0
+"flagged, kept: destination is not a country",49,1860759.0

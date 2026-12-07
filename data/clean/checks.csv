@@ -1,0 +1,16 @@
+check,result,detail
+no duplicate rows,ok,6697 rows in 5 pulls
+only total rows (all transport modes and customs procedures),ok,
+weights are in kilograms,ok,
+every code has a name,ok,
+no answer near the 500-row limit,ok,largest answer: 80 rows
+"destinations add up to World, months, tonnes",ok,"149 tested, 27 skipped because World has no figure"
+"destinations add up to World, months, value_usd",ok,"176 tested, 0 skipped because World has no figure"
+"destinations add up to World, years, tonnes",ok,"10 tested, 4 skipped because World has no figure"
+"destinations add up to World, years, value_usd",ok,"14 tested, 0 skipped because World has no figure"
+yearly rows have a weight,see detail,South Africa to China 2021: 6.52 Mt taken from the months; South Africa to Spain 2021: 0.03 Mt taken from the months; South Africa to Viet Nam 2023: 2.05 Mt taken from the months; South Africa to Viet Nam 2024: 4.53 Mt taken from the months
+each year equals the sum of its months (2%),see detail,South Africa 2019: months -6.2%; South Africa 2020: months -8.7%; South Africa 2022: months -2.7%
+"the same, for coal to Israel only",see detail,South Africa 2020: months -33.9%
+no missing months,see detail,South Africa 202012
+large monthly rows have a weight (over 5 million dollars),see detail,South Africa to India 201903: $275m; South Africa to Mozambique 201911: $6m; South Africa to United Arab Emirates 202105: $8m; South Africa to China 202108: $8m; South Africa to Germany 202205: $37m; South Africa to India 202206: $290m; South Africa to Germany 202210: $51m; South Africa to Italy 202304: $46m; South Africa to China 202404: $17m; South Africa to Viet Nam 202406: $66m
+the same rows in pulls A and C agree,ok,

@@ -1,0 +1,120 @@
+freq,period,year,month,exporter_code,exporter,tonnes,value_usd,weight_reported,weight_estimated,source
+A,2019,2019,,170,Colombia,4797026.5,335077274.13,True,False,C_to_israel/A_2019.json
+A,2019,2019,,203,Czechia,23.0,8261.0,True,False,C_to_israel/A_2019.json
+A,2019,2019,,275,State of Palestine,3.959,757.55,True,True,C_to_israel/A_2019.json
+A,2019,2019,,400,Jordan,6.81,7828.17,True,False,C_to_israel/A_2019.json
+A,2019,2019,,440,Lithuania,1.4,1349.0,True,False,C_to_israel/A_2019.json
+A,2019,2019,,643,Russian Federation,3169987.975,171474128.78,True,False,C_to_israel/A_2019.json
+A,2019,2019,,710,South Africa,340245.0,25785907.75,True,False,C_to_israel/A_2019.json
+A,2019,2019,,792,Türkiye,79.0,33335.0,True,False,C_to_israel/A_2019.json
+A,2019,2019,,818,Egypt,109.848,12000.0,True,True,C_to_israel/A_2019.json
+A,2019,2019,,842,USA,70.0,34080.0,True,False,C_to_israel/A_2019.json
+A,2020,2020,,124,Canada,0.27,23.11,True,True,C_to_israel/A_2020.json
+A,2020,2020,,170,Colombia,5495885.36,269460788.27,True,False,C_to_israel/A_2020.json
+A,2020,2020,,643,Russian Federation,2539892.03,114255940.21,True,False,C_to_israel/A_2020.json
+A,2020,2020,,710,South Africa,502282.0,28992700.42,True,False,C_to_israel/A_2020.json
+A,2020,2020,,818,Egypt,7.593,560.0,True,True,C_to_israel/A_2020.json
+A,2020,2020,,826,United Kingdom,2.25,21651.49,True,False,C_to_israel/A_2020.json
+A,2020,2020,,842,USA,174.0,85120.0,True,False,C_to_israel/A_2020.json
+A,2021,2021,,36,Australia,10.0,3049.07,True,False,C_to_israel/A_2021.json
+A,2021,2021,,170,Colombia,3241245.0,273638717.13,True,False,C_to_israel/A_2021.json
+A,2021,2021,,276,Germany,51.425,28542.52,True,False,C_to_israel/A_2021.json
+A,2021,2021,,643,Russian Federation,2354753.382,157092936.16,True,False,C_to_israel/A_2021.json
+A,2021,2021,,710,South Africa,831320.771,101005772.76,True,False,C_to_israel/A_2021.json
+A,2021,2021,,724,Spain,10.56,23365.04,True,False,C_to_israel/A_2021.json
+A,2021,2021,,792,Türkiye,397.95,108043.0,True,False,C_to_israel/A_2021.json
+A,2021,2021,,818,Egypt,15.481,1080.0,True,True,C_to_israel/A_2021.json
+A,2021,2021,,826,United Kingdom,3.0,1821.02,True,False,C_to_israel/A_2021.json
+A,2022,2022,,170,Colombia,4172698.0,1030843912.66,True,False,C_to_israel/A_2022.json
+A,2022,2022,,275,State of Palestine,2.048,788.07,True,True,C_to_israel/A_2022.json
+A,2022,2022,,276,Germany,11.0,4579.66,True,False,C_to_israel/A_2022.json
+A,2022,2022,,710,South Africa,664170.978,184502431.36,True,False,C_to_israel/A_2022.json
+A,2022,2022,,724,Spain,10.56,20613.43,True,False,C_to_israel/A_2022.json
+A,2022,2022,,792,Türkiye,1882.374,684797.0,True,False,C_to_israel/A_2022.json
+A,2022,2022,,826,United Kingdom,27.5,11509.04,True,False,C_to_israel/A_2022.json
+A,2022,2022,,842,USA,119.0,58080.0,True,False,C_to_israel/A_2022.json
+A,2023,2023,,156,China,2505.0,885024.0,True,False,C_to_israel/A_2023.json
+A,2023,2023,,170,Colombia,3043436.0,446919146.43,True,False,C_to_israel/A_2023.json
+A,2023,2023,,398,Kazakhstan,278794.88,6424369.74,True,False,C_to_israel/A_2023.json
+A,2023,2023,,699,India,0.025,18.56,True,False,C_to_israel/A_2023.json
+A,2023,2023,,710,South Africa,534678.829,78748035.16,True,False,C_to_israel/A_2023.json
+A,2023,2023,,792,Türkiye,712.399,122952.0,True,False,C_to_israel/A_2023.json
+A,2024,2024,,36,Australia,136362.0,19405010.71,True,False,C_to_israel/A_2024.json
+A,2024,2024,,156,China,661.0,216500.0,True,False,C_to_israel/A_2024.json
+A,2024,2024,,170,Colombia,2261684.0,225221436.81,True,False,C_to_israel/A_2024.json
+A,2024,2024,,380,Italy,,3182.2,False,False,C_to_israel/A_2024.json
+A,2024,2024,,398,Kazakhstan,679989.0,10991638.89,True,False,C_to_israel/A_2024.json
+A,2024,2024,,699,India,0.225,309.7,True,False,C_to_israel/A_2024.json
+A,2024,2024,,710,South Africa,722396.016,72954884.62,True,False,C_to_israel/A_2024.json
+A,2024,2024,,757,Switzerland,,581.28,False,False,C_to_israel/A_2024.json
+A,2024,2024,,792,Türkiye,397.68,80272.0,True,False,C_to_israel/A_2024.json
+A,2024,2024,,818,Egypt,6.835,2720.0,True,True,C_to_israel/A_2024.json
+A,2024,2024,,842,USA,137.0,67080.0,True,False,C_to_israel/A_2024.json
+A,2025,2025,,156,China,15.0,19170.0,True,False,C_to_israel/A_2025.json
+A,2025,2025,,170,Colombia,897735.0,84890577.99,True,False,C_to_israel/A_2025.json
+A,2025,2025,,276,Germany,240.8,304426.57,True,False,C_to_israel/A_2025.json
+A,2025,2025,,398,Kazakhstan,77870.0,1481783.9,True,False,C_to_israel/A_2025.json
+A,2025,2025,,710,South Africa,1856560.716,157721069.54,True,False,C_to_israel/A_2025.json
+M,202309,2023,9,156,China,420.0,148548.0,True,False,C_to_israel/M_202309.json
+M,202309,2023,9,170,Colombia,168762.0,23729624.82,True,False,C_to_israel/M_202309.json
+M,202310,2023,10,156,China,5.0,1500.0,True,False,C_to_israel/M_202310.json
+M,202310,2023,10,170,Colombia,175666.0,17547543.99,True,False,C_to_israel/M_202310.json
+M,202310,2023,10,398,Kazakhstan,3726.0,44712.0,True,False,C_to_israel/M_202310.json
+M,202310,2023,10,710,South Africa,33620.0,3207121.23,True,False,C_to_israel/M_202310.json
+M,202310,2023,10,792,Türkiye,200.575,18878.0,True,False,C_to_israel/M_202310.json
+M,202311,2023,11,170,Colombia,341983.0,38482515.48,True,False,C_to_israel/M_202311.json
+M,202311,2023,11,398,Kazakhstan,82557.0,1195425.2,True,False,C_to_israel/M_202311.json
+M,202311,2023,11,710,South Africa,0.005,0.05,True,False,C_to_israel/M_202311.json
+M,202312,2023,12,156,China,400.0,124800.0,True,False,C_to_israel/M_202312.json
+M,202312,2023,12,170,Colombia,245671.0,26787913.16,True,False,C_to_israel/M_202312.json
+M,202312,2023,12,398,Kazakhstan,53021.2,690866.77,True,False,C_to_israel/M_202312.json
+M,202312,2023,12,699,India,0.025,18.4,True,False,C_to_israel/M_202312.json
+M,202312,2023,12,710,South Africa,167500.005,20907544.84,True,False,C_to_israel/M_202312.json
+M,202312,2023,12,792,Türkiye,98.99,8217.0,True,False,C_to_israel/M_202312.json
+M,202401,2024,1,170,Colombia,232435.0,24371430.75,True,False,C_to_israel/M_202401.json
+M,202401,2024,1,398,Kazakhstan,29100.0,435627.0,True,False,C_to_israel/M_202401.json
+M,202401,2024,1,710,South Africa,165896.005,15604560.32,True,False,C_to_israel/M_202401.json
+M,202402,2024,2,156,China,400.0,124400.0,True,False,C_to_israel/M_202402.json
+M,202402,2024,2,170,Colombia,409787.0,39142814.65,True,False,C_to_israel/M_202402.json
+M,202402,2024,2,398,Kazakhstan,82662.0,1425919.5,True,False,C_to_israel/M_202402.json
+M,202402,2024,2,699,India,0.025,243.71,True,False,C_to_israel/M_202402.json
+M,202402,2024,2,792,Türkiye,201.68,21122.0,True,False,C_to_israel/M_202402.json
+M,202403,2024,3,170,Colombia,248512.0,24559495.72,True,False,C_to_israel/M_202403.json
+M,202403,2024,3,380,Italy,,3196.43,False,False,C_to_israel/M_202403.json
+M,202404,2024,4,156,China,250.0,77250.0,True,False,C_to_israel/M_202404.json
+M,202404,2024,4,792,Türkiye,196.0,59150.0,True,False,C_to_israel/M_202404.json
+M,202404,2024,4,842,USA,137.0,67080.0,True,False,C_to_israel/M_202404.json
+M,202406,2024,6,170,Colombia,258381.5,23647585.09,True,False,C_to_israel/M_202406.json
+M,202407,2024,7,156,China,11.0,14850.0,True,False,C_to_israel/M_202407.json
+M,202407,2024,7,170,Colombia,603205.5,62068972.54,True,False,C_to_israel/M_202407.json
+M,202408,2024,8,710,South Africa,238700.005,24253876.62,True,False,C_to_israel/M_202408.json
+M,202409,2024,9,36,Australia,136362.0,19903768.94,True,False,C_to_israel/M_202409.json
+M,202409,2024,9,699,India,0.2,72.8,True,False,C_to_israel/M_202409.json
+M,202409,2024,9,710,South Africa,159232.001,17837770.96,True,False,C_to_israel/M_202409.json
+M,202410,2024,10,170,Colombia,167120.0,16088642.4,True,False,C_to_israel/M_202410.json
+M,202410,2024,10,710,South Africa,158568.0,16637840.77,True,False,C_to_israel/M_202410.json
+M,202411,2024,11,710,South Africa,0.005,0.06,True,False,C_to_israel/M_202411.json
+M,202411,2024,11,818,Egypt,6.835,2720.0,True,True,C_to_israel/M_202411.json
+M,202412,2024,12,170,Colombia,342243.0,35342495.66,True,False,C_to_israel/M_202412.json
+M,202412,2024,12,757,Switzerland,,581.28,False,False,C_to_israel/M_202412.json
+M,202501,2025,1,170,Colombia,223714.0,22032596.75,True,False,C_to_israel/M_202501.json
+M,202501,2025,1,398,Kazakhstan,53298.265,1096253.38,True,False,C_to_israel/M_202501.json
+M,202501,2025,1,710,South Africa,175667.0,18324640.8,True,False,C_to_israel/M_202501.json
+M,202502,2025,2,170,Colombia,172589.0,17215497.42,True,False,C_to_israel/M_202502.json
+M,202502,2025,2,398,Kazakhstan,24571.735,385530.52,True,False,C_to_israel/M_202502.json
+M,202502,2025,2,710,South Africa,68488.0,6295360.87,True,False,C_to_israel/M_202502.json
+M,202503,2025,3,170,Colombia,166746.0,15319908.16,True,False,C_to_israel/M_202503.json
+M,202503,2025,3,710,South Africa,223628.02,19416531.9,True,False,C_to_israel/M_202503.json
+M,202504,2025,4,710,South Africa,18.686,4874.12,True,False,C_to_israel/M_202504.json
+M,202505,2025,5,710,South Africa,239032.005,20276976.69,True,False,C_to_israel/M_202505.json
+M,202507,2025,7,170,Colombia,168447.0,14895659.03,True,False,C_to_israel/M_202507.json
+M,202507,2025,7,710,South Africa,148558.005,12692896.25,True,False,C_to_israel/M_202507.json
+M,202508,2025,8,170,Colombia,166239.0,15426916.63,True,False,C_to_israel/M_202508.json
+M,202508,2025,8,710,South Africa,330754.0,28435946.78,True,False,C_to_israel/M_202508.json
+M,202509,2025,9,710,South Africa,169552.0,14081531.73,True,False,C_to_israel/M_202509.json
+M,202510,2025,10,710,South Africa,167136.0,12857720.67,True,False,C_to_israel/M_202510.json
+M,202511,2025,11,710,South Africa,333727.0,25334589.73,True,False,C_to_israel/M_202511.json
+M,202512,2025,12,276,Germany,240.8,304426.57,True,False,C_to_israel/M_202512.json
+M,202601,2026,1,710,South Africa,170066.0,14413758.42,True,False,C_to_israel/M_202601.json
+M,202602,2026,2,710,South Africa,167442.0,15172324.92,True,False,C_to_israel/M_202602.json
+M,202603,2026,3,710,South Africa,504872.025,50377491.04,True,False,C_to_israel/M_202603.json

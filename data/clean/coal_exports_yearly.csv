@@ -1,0 +1,773 @@
+year,exporter,destination_code,destination,is_country,tonnes,weight_from,value_usd,tonnes_in_months,tonnes_270112
+2019,Colombia,32,Argentina,True,186339.7,yearly figure,17021176.29,186339.7,186339.7
+2019,Colombia,56,Belgium,True,15118.77,yearly figure,1239647.9,15118.77,15118.77
+2019,Colombia,76,Brazil,True,4508336.6,yearly figure,369380651.78,4508336.6,4382080.6
+2019,Colombia,100,Bulgaria,True,18.2,yearly figure,4140.0,18.2,
+2019,Colombia,124,Canada,True,1885131.1,yearly figure,131723462.2,1885131.1,1885131.1
+2019,Colombia,152,Chile,True,7817131.0,yearly figure,454971506.09,7817131.0,7817131.0
+2019,Colombia,156,China,True,1699345.4,yearly figure,88150304.73,1699345.4,1699345.4
+2019,Colombia,191,Croatia,True,70903.3,yearly figure,4729053.03,70903.3,70903.3
+2019,Colombia,192,Cuba,True,97.5,yearly figure,34450.0,97.5,
+2019,Colombia,208,Denmark,True,52898.0,yearly figure,3839750.52,52898.0,52898.0
+2019,Colombia,214,Dominican Rep.,True,1125712.9,yearly figure,74167266.58,1125712.9,1125712.9
+2019,Colombia,218,Ecuador,True,129.0,yearly figure,18950.0,129.0,20.0
+2019,Colombia,251,France,True,392760.0,yearly figure,31786394.03,392760.0,392760.0
+2019,Colombia,276,Germany,True,45.16,yearly figure,10230.7,45.16,0.03
+2019,Colombia,320,Guatemala,True,2250943.6,yearly figure,165852971.22,2250943.6,2250943.6
+2019,Colombia,372,Ireland,True,257946.6,yearly figure,20571051.58,257946.6,257946.6
+2019,Colombia,376,Israel,True,4797026.5,yearly figure,335077274.13,4797026.5,4797026.5
+2019,Colombia,380,Italy,True,1037921.95,yearly figure,63313076.84,1037921.95,1037875.3
+2019,Colombia,392,Japan,True,1214686.68,yearly figure,117780619.6,1214686.68,1214686.68
+2019,Colombia,408,Dem. People's Rep. of Korea,True,22000.0,yearly figure,2772000.0,22000.0,22000.0
+2019,Colombia,410,Rep. of Korea,True,4165124.0,yearly figure,302666908.74,4165124.0,4165124.0
+2019,Colombia,422,Lebanon,True,28.0,yearly figure,13853.0,28.0,
+2019,Colombia,458,Malaysia,True,59.13,yearly figure,14486.85,59.13,59.13
+2019,Colombia,484,Mexico,True,4243384.26,yearly figure,325558717.28,4243384.26,4243384.26
+2019,Colombia,490,"Other Asia, nes",True,678216.0,yearly figure,43789703.55,678216.0,678216.0
+2019,Colombia,504,Morocco,True,124622.0,yearly figure,7273368.01,124622.0,124622.0
+2019,Colombia,528,Netherlands,True,4731672.0,yearly figure,333249173.09,4731672.0,4731672.0
+2019,Colombia,558,Nicaragua,True,18.0,yearly figure,6941.75,18.0,18.0
+2019,Colombia,591,Panama,True,814405.3,yearly figure,45977312.87,814405.3,814405.3
+2019,Colombia,604,Peru,True,366457.68,yearly figure,34206965.17,366457.68,366456.38
+2019,Colombia,616,Poland,True,1200601.049,yearly figure,100429662.57,1200601.049,1200361.3
+2019,Colombia,620,Portugal,True,2389836.59,yearly figure,159476926.36,2389836.59,2389766.0
+2019,Colombia,699,India,True,699483.2,yearly figure,37932941.26,699483.2,699483.2
+2019,Colombia,702,Singapore,True,46732.7,yearly figure,2632400.39,46732.7,46732.7
+2019,Colombia,724,Spain,True,1631531.8,yearly figure,111459809.76,1631531.8,1631531.8
+2019,Colombia,764,Thailand,True,163800.0,yearly figure,6925468.23,163800.0,163800.0
+2019,Colombia,792,Türkiye,True,17178340.05,yearly figure,1111727680.49,17178340.05,17178340.05
+2019,Colombia,804,Ukraine,True,215245.0,yearly figure,10199110.14,215245.0,215245.0
+2019,Colombia,818,Egypt,True,45094.5,yearly figure,2286061.17,45094.5,45094.5
+2019,Colombia,826,United Kingdom,True,650938.6,yearly figure,55875514.47,650938.6,650938.6
+2019,Colombia,842,USA,True,4868835.4,yearly figure,309785949.89,4868835.4,4868835.4
+2019,Colombia,862,Venezuela,True,150.0,yearly figure,44475.0,150.0,
+2020,Colombia,32,Argentina,True,341607.18,yearly figure,19617494.22,341607.18,341551.18
+2020,Colombia,36,Australia,True,8.734,yearly figure,393.0,8.734,8.734
+2020,Colombia,56,Belgium,True,23.0,yearly figure,8050.0,23.0,
+2020,Colombia,76,Brazil,True,4205630.48,yearly figure,259955233.49,4205630.48,4205630.48
+2020,Colombia,124,Canada,True,1224123.55,yearly figure,83044551.11,1224123.55,1224123.55
+2020,Colombia,152,Chile,True,7004513.48,yearly figure,299757628.53,7004513.48,7004513.48
+2020,Colombia,156,China,True,1364337.6,yearly figure,68487316.47,1364337.6,1364337.6
+2020,Colombia,191,Croatia,True,12.0,yearly figure,663.84,12.0,12.0
+2020,Colombia,192,Cuba,True,52.5,yearly figure,18900.0,52.5,
+2020,Colombia,214,Dominican Rep.,True,1027878.04,yearly figure,50853598.44,1027878.04,1027798.04
+2020,Colombia,218,Ecuador,True,192.5,yearly figure,53688.5,192.5,52.5
+2020,Colombia,251,France,True,441446.29,yearly figure,25531420.29,441446.29,441446.29
+2020,Colombia,266,Gabon,True,2200.07,yearly figure,224407.14,2200.07,2200.07
+2020,Colombia,276,Germany,True,176128.4,yearly figure,10383670.86,176128.4,176102.0
+2020,Colombia,320,Guatemala,True,2247630.07,yearly figure,130045130.89,2247630.07,2247630.07
+2020,Colombia,372,Ireland,True,2268.34,yearly figure,183735.54,2268.34,2268.34
+2020,Colombia,376,Israel,True,5495885.36,yearly figure,269460788.27,5495885.36,5495885.36
+2020,Colombia,380,Italy,True,455282.87,yearly figure,22561629.05,455282.87,455282.87
+2020,Colombia,392,Japan,True,954946.62,yearly figure,75373691.26,954946.62,954946.62
+2020,Colombia,408,Dem. People's Rep. of Korea,True,22427.0,yearly figure,748388.99,22427.0,22427.0
+2020,Colombia,410,Rep. of Korea,True,5724508.0,yearly figure,286246458.99,5724508.0,5724508.0
+2020,Colombia,422,Lebanon,True,40.0,yearly figure,11975.6,40.0,
+2020,Colombia,484,Mexico,True,3441718.22,yearly figure,270485895.17,3441718.22,3441718.22
+2020,Colombia,490,"Other Asia, nes",True,452490.0,yearly figure,24182597.5,452490.0,452490.0
+2020,Colombia,504,Morocco,True,151422.0,yearly figure,6624855.34,151422.0,151422.0
+2020,Colombia,528,Netherlands,True,3525577.283,yearly figure,204401316.57,3525577.283,3525577.283
+2020,Colombia,591,Panama,True,1149102.7,yearly figure,56665685.77,1149102.7,1149102.7
+2020,Colombia,604,Peru,True,233449.77,yearly figure,12958825.86,233449.77,233449.77
+2020,Colombia,616,Poland,True,762007.67,yearly figure,40008274.2,762007.67,762007.67
+2020,Colombia,620,Portugal,True,315357.0,yearly figure,17010701.7,315357.0,315311.0
+2020,Colombia,699,India,True,3784651.0,yearly figure,183681616.46,3784651.0,3784651.0
+2020,Colombia,724,Spain,True,411332.63,yearly figure,20260375.91,411332.63,411332.63
+2020,Colombia,752,Sweden,True,5148.27,yearly figure,527088.24,5148.27,5121.27
+2020,Colombia,764,Thailand,True,173469.0,yearly figure,6966515.04,173469.0,173469.0
+2020,Colombia,792,Türkiye,True,18842315.14,yearly figure,835572052.88,18842315.14,18842315.14
+2020,Colombia,804,Ukraine,True,87995.5,yearly figure,4324098.87,87995.5,87995.5
+2020,Colombia,826,United Kingdom,True,109957.1,yearly figure,7761815.49,109957.1,109957.1
+2020,Colombia,842,USA,True,3697447.22,yearly figure,248689852.68,3697447.22,3697447.22
+2021,Colombia,32,Argentina,True,610393.06,yearly figure,61547502.17,610393.06,610222.06
+2021,Colombia,56,Belgium,True,77956.54,yearly figure,3237790.7,77956.54,77956.54
+2021,Colombia,76,Brazil,True,5407851.829,yearly figure,516079489.26,5407851.829,5298611.499
+2021,Colombia,124,Canada,True,1184570.47,yearly figure,96818712.26,1184570.47,1184570.47
+2021,Colombia,152,Chile,True,6163979.257,yearly figure,450258234.81,6163979.257,6163979.257
+2021,Colombia,156,China,True,3638546.85,yearly figure,239669777.29,3638546.85,3638546.85
+2021,Colombia,191,Croatia,True,135894.58,yearly figure,18339008.43,135894.58,135894.58
+2021,Colombia,192,Cuba,True,182.5,yearly figure,58334.0,182.5,124.0
+2021,Colombia,214,Dominican Rep.,True,806434.03,yearly figure,98338811.74,806434.03,806434.03
+2021,Colombia,218,Ecuador,True,73.5,yearly figure,13010.0,73.5,38.5
+2021,Colombia,251,France,True,669766.81,yearly figure,44509334.55,669766.81,669766.81
+2021,Colombia,276,Germany,True,330620.0,yearly figure,18927865.47,330620.0,330620.0
+2021,Colombia,320,Guatemala,True,1761804.73,yearly figure,117374190.85,1761804.73,1761804.73
+2021,Colombia,340,Honduras,True,29223.53,yearly figure,3010023.59,29223.53,29223.53
+2021,Colombia,372,Ireland,True,40529.5,yearly figure,3799476.0,40529.5,40529.5
+2021,Colombia,376,Israel,True,3241245.0,yearly figure,273638717.13,3241245.0,3241245.0
+2021,Colombia,380,Italy,True,142147.0,yearly figure,15632009.18,142147.0,142147.0
+2021,Colombia,392,Japan,True,1092000.08,yearly figure,92852492.79,1092000.08,1092000.08
+2021,Colombia,410,Rep. of Korea,True,3089766.0,yearly figure,197598517.34,3089766.0,3089766.0
+2021,Colombia,484,Mexico,True,190.84,yearly figure,87577.1,190.84,175.84
+2021,Colombia,490,"Other Asia, nes",True,435346.0,yearly figure,30734845.55,435346.0,435346.0
+2021,Colombia,504,Morocco,True,176775.0,yearly figure,15049241.5,176775.0,176775.0
+2021,Colombia,528,Netherlands,True,5969356.64,yearly figure,430139692.52,5969356.64,5969356.64
+2021,Colombia,558,Nicaragua,True,17.0,yearly figure,5624.82,17.0,17.0
+2021,Colombia,591,Panama,True,908245.46,yearly figure,65407922.13,908245.46,908181.46
+2021,Colombia,604,Peru,True,132189.0,yearly figure,8673626.15,132189.0,132189.0
+2021,Colombia,616,Poland,True,492212.78,yearly figure,26766435.21,492212.78,492212.78
+2021,Colombia,620,Portugal,True,130.0,yearly figure,26798.0,130.0,40.0
+2021,Colombia,699,India,True,167404.0,yearly figure,8427117.36,167404.0,167404.0
+2021,Colombia,702,Singapore,True,10451.81,yearly figure,1095245.17,10451.81,10451.81
+2021,Colombia,724,Spain,True,1826709.19,yearly figure,169366866.08,1826709.19,1826680.95
+2021,Colombia,752,Sweden,True,2141.41,yearly figure,342625.6,2141.41,2141.41
+2021,Colombia,784,United Arab Emirates,True,167948.29,yearly figure,9338613.41,167948.29,167948.29
+2021,Colombia,792,Türkiye,True,13659335.47,yearly figure,1123514603.31,13659335.47,13659335.47
+2021,Colombia,826,United Kingdom,True,131485.5,yearly figure,11932639.11,131485.5,131485.5
+2021,Colombia,842,USA,True,3097421.91,yearly figure,227863032.68,3097421.91,3097420.91
+2021,Colombia,862,Venezuela,True,33.0,yearly figure,12636.0,33.0,15.0
+2022,Colombia,32,Argentina,True,554593.0,yearly figure,108938937.03,554593.0,554536.0
+2022,Colombia,56,Belgium,True,35127.89,yearly figure,7903775.25,35127.89,35127.89
+2022,Colombia,76,Brazil,True,3178530.76,yearly figure,614108588.92,3178530.76,3045217.66
+2022,Colombia,124,Canada,True,1439593.65,yearly figure,231761137.07,1439593.65,1439593.65
+2022,Colombia,152,Chile,True,4278971.151,yearly figure,938224436.25,4278971.151,4278971.151
+2022,Colombia,156,China,True,378477.59,yearly figure,59139464.79,378477.59,378477.59
+2022,Colombia,191,Croatia,True,42.86,yearly figure,3214.5,42.86,42.86
+2022,Colombia,192,Cuba,True,233.1,yearly figure,74746.2,233.1,233.1
+2022,Colombia,208,Denmark,True,247977.3,yearly figure,88431031.05,247977.3,247977.3
+2022,Colombia,214,Dominican Rep.,True,2480217.85,yearly figure,503705672.87,2480217.85,2480217.85
+2022,Colombia,218,Ecuador,True,240.0,yearly figure,50938.12,240.0,140.0
+2022,Colombia,251,France,True,459641.37,yearly figure,87014178.65,459641.37,459641.37
+2022,Colombia,266,Gabon,True,2200.0,yearly figure,836000.0,2200.0,2200.0
+2022,Colombia,276,Germany,True,779471.22,yearly figure,250893909.55,779471.22,779471.22
+2022,Colombia,320,Guatemala,True,1198483.67,yearly figure,170684625.08,1198483.67,1198483.67
+2022,Colombia,360,Indonesia,True,82012.0,yearly figure,28978120.08,82012.0,82012.0
+2022,Colombia,372,Ireland,True,611636.63,yearly figure,231310172.31,611636.63,611636.63
+2022,Colombia,376,Israel,True,4172698.0,yearly figure,1030843912.66,4172698.0,4172698.0
+2022,Colombia,380,Italy,True,340576.6,yearly figure,124095267.2,340576.6,340576.6
+2022,Colombia,392,Japan,True,1260635.0,yearly figure,150343543.28,1260635.0,1260635.0
+2022,Colombia,410,Rep. of Korea,True,2145356.0,yearly figure,257356253.17,2145356.0,2145356.0
+2022,Colombia,484,Mexico,True,2276638.97,yearly figure,326781118.87,2276638.97,2276638.97
+2022,Colombia,490,"Other Asia, nes",True,412150.0,yearly figure,84439054.37,412150.0,412150.0
+2022,Colombia,504,Morocco,True,391706.48,yearly figure,95991269.13,391706.48,391706.48
+2022,Colombia,528,Netherlands,True,8091851.935,yearly figure,1810285371.83,8091851.935,8091851.935
+2022,Colombia,591,Panama,True,907191.5,yearly figure,69857224.52,907191.5,907191.5
+2022,Colombia,604,Peru,True,351513.62,yearly figure,57257593.36,351513.62,351513.62
+2022,Colombia,616,Poland,True,2375054.82,yearly figure,391478178.89,2375054.82,2375054.82
+2022,Colombia,642,Romania,True,54587.0,yearly figure,20628427.3,54587.0,54587.0
+2022,Colombia,686,Senegal,True,40366.0,yearly figure,5817144.26,40366.0,40366.0
+2022,Colombia,699,India,True,51225.0,yearly figure,4098000.0,51225.0,51225.0
+2022,Colombia,702,Singapore,True,58495.08,yearly figure,4748466.22,58495.08,58495.08
+2022,Colombia,710,South Africa,True,55903.97,yearly figure,4751837.45,55903.97,55903.97
+2022,Colombia,724,Spain,True,1483742.52,yearly figure,309281277.23,1483742.52,1483722.44
+2022,Colombia,792,Türkiye,True,11891714.09,yearly figure,1961571138.09,11891714.09,11881216.23
+2022,Colombia,804,Ukraine,True,247999.06,yearly figure,29181086.11,247999.06,247999.06
+2022,Colombia,826,United Kingdom,True,441817.09,yearly figure,85868988.75,441817.09,441817.09
+2022,Colombia,842,USA,True,3782996.607,yearly figure,357834195.25,3782996.607,3782995.107
+2022,Colombia,862,Venezuela,True,150.0,yearly figure,34426.5,150.0,
+2023,Colombia,32,Argentina,True,200503.0,yearly figure,28553005.22,200503.0,200503.0
+2023,Colombia,56,Belgium,True,302744.6,yearly figure,54500573.32,302744.6,201712.0
+2023,Colombia,76,Brazil,True,2415717.625,yearly figure,366595997.84,2415717.625,2326765.9
+2023,Colombia,84,Belize,True,18375.0,yearly figure,3686025.0,18375.0,18375.0
+2023,Colombia,124,Canada,True,1322915.6,yearly figure,137944835.58,1322915.6,1322915.6
+2023,Colombia,152,Chile,True,2724932.084,yearly figure,451836466.58,2724932.084,2724097.0
+2023,Colombia,156,China,True,4487103.83,yearly figure,458423920.08,4487103.83,4487103.83
+2023,Colombia,191,Croatia,True,139445.0,yearly figure,15709642.7,139445.0,139445.0
+2023,Colombia,192,Cuba,True,110.0,yearly figure,35460.0,110.0,
+2023,Colombia,208,Denmark,True,93574.71,yearly figure,16405441.06,93574.71,93574.71
+2023,Colombia,214,Dominican Rep.,True,1359362.3,yearly figure,186257066.4,1359362.3,1359362.3
+2023,Colombia,218,Ecuador,True,265.1,yearly figure,71608.72,265.1,131.0
+2023,Colombia,246,Finland,True,77431.5,yearly figure,19830978.9,77431.5,77431.5
+2023,Colombia,251,France,True,297904.5,yearly figure,53790163.77,297904.5,297904.5
+2023,Colombia,276,Germany,True,687587.73,yearly figure,147824219.02,687587.73,687587.73
+2023,Colombia,320,Guatemala,True,1086921.6,yearly figure,115840107.96,1086921.6,1086921.6
+2023,Colombia,340,Honduras,True,28300.0,yearly figure,2764742.47,28300.0,25300.0
+2023,Colombia,344,"China, Hong Kong SAR",True,20863.1,yearly figure,1825775.02,20863.1,20863.1
+2023,Colombia,372,Ireland,True,446052.11,yearly figure,107788257.3,446052.11,446052.11
+2023,Colombia,376,Israel,True,3043436.0,yearly figure,446919146.43,3043436.0,3043436.0
+2023,Colombia,380,Italy,True,475092.5,yearly figure,84913589.66,475092.5,475092.5
+2023,Colombia,388,Jamaica,True,8085.0,yearly figure,1765764.0,8085.0,8085.0
+2023,Colombia,392,Japan,True,1684387.0,yearly figure,326653924.12,1684387.0,1684387.0
+2023,Colombia,410,Rep. of Korea,True,5639802.0,yearly figure,552948739.18,5639802.0,5639802.0
+2023,Colombia,428,Latvia,True,54441.6,yearly figure,8969714.69,54441.6,54441.6
+2023,Colombia,484,Mexico,True,3756056.0,yearly figure,574997660.83,3756056.0,3756056.0
+2023,Colombia,490,"Other Asia, nes",True,897919.0,yearly figure,161377812.84,897919.0,897919.0
+2023,Colombia,504,Morocco,True,1688515.0,yearly figure,168409754.35,1688515.0,1688515.0
+2023,Colombia,528,Netherlands,True,7703736.0,yearly figure,1316303687.4,7703736.0,7703736.0
+2023,Colombia,540,New Caledonia,True,6889.96,yearly figure,771675.52,6889.96,6889.96
+2023,Colombia,558,Nicaragua,True,20.75,yearly figure,10000.05,20.75,
+2023,Colombia,591,Panama,True,799575.4,yearly figure,62953285.12,799575.4,799561.3
+2023,Colombia,604,Peru,True,270005.8,yearly figure,44493674.04,270005.8,270005.8
+2023,Colombia,616,Poland,True,4539649.16,yearly figure,882799529.69,4539649.16,4539649.16
+2023,Colombia,699,India,True,241099.0,yearly figure,21356461.42,241099.0,241099.0
+2023,Colombia,702,Singapore,True,5739.34,yearly figure,1130912.46,5739.34,5739.34
+2023,Colombia,705,Slovenia,True,81942.0,yearly figure,27071997.96,81942.0,81942.0
+2023,Colombia,710,South Africa,True,44000.0,yearly figure,3750151.0,44000.0,44000.0
+2023,Colombia,724,Spain,True,1250843.4,yearly figure,173817760.26,1250843.4,1250605.2
+2023,Colombia,792,Türkiye,True,5865686.9,yearly figure,728971438.58,5865686.9,5865686.9
+2023,Colombia,826,United Kingdom,True,443531.4,yearly figure,58448277.72,443531.4,436242.5
+2023,Colombia,842,USA,True,2531375.94,yearly figure,229102850.61,2531375.94,2531351.97
+2023,Colombia,862,Venezuela,True,67.0,yearly figure,15092.6,67.0,64.0
+2024,Colombia,32,Argentina,True,198484.17,yearly figure,20025897.1,198484.17,198484.17
+2024,Colombia,56,Belgium,True,172307.16,yearly figure,20032127.68,172307.16,172307.16
+2024,Colombia,76,Brazil,True,3206062.935,yearly figure,394523083.27,3206062.935,3195062.935
+2024,Colombia,124,Canada,True,1413869.87,yearly figure,136284699.86,1413869.87,1413869.87
+2024,Colombia,152,Chile,True,4377886.197,yearly figure,440385296.48,4377886.197,4377886.197
+2024,Colombia,156,China,True,6975132.65,yearly figure,576906017.65,6975132.65,6975132.65
+2024,Colombia,191,Croatia,True,138873.93,yearly figure,12062211.04,138873.93,138873.93
+2024,Colombia,192,Cuba,True,50.0,yearly figure,25600.0,50.0,
+2024,Colombia,203,Czechia,True,105.0,yearly figure,12600.0,105.0,105.0
+2024,Colombia,208,Denmark,True,86664.99,yearly figure,9857919.53,86664.99,86664.99
+2024,Colombia,214,Dominican Rep.,True,2302873.35,yearly figure,217509385.02,2302873.35,2302369.05
+2024,Colombia,218,Ecuador,True,172.5,yearly figure,31151.71,172.5,75.0
+2024,Colombia,233,Estonia,True,31200.0,yearly figure,4274400.0,31200.0,31200.0
+2024,Colombia,251,France,True,162581.57,yearly figure,21001866.17,162581.57,162581.57
+2024,Colombia,266,Gabon,True,1099.69,yearly figure,185297.77,1099.69,1099.69
+2024,Colombia,276,Germany,True,353687.14,yearly figure,49269693.53,353687.14,353664.0
+2024,Colombia,320,Guatemala,True,1645762.27,yearly figure,158138431.74,1645762.27,1645762.27
+2024,Colombia,340,Honduras,True,27500.0,yearly figure,2733526.0,27500.0,27500.0
+2024,Colombia,344,"China, Hong Kong SAR",True,159343.0,yearly figure,14943085.2,159343.0,159343.0
+2024,Colombia,360,Indonesia,True,58637.0,yearly figure,7220618.7,58637.0,58637.0
+2024,Colombia,376,Israel,True,2261684.0,yearly figure,225221436.81,2261684.0,2261684.0
+2024,Colombia,380,Italy,True,202777.85,yearly figure,24852704.88,202777.85,202777.85
+2024,Colombia,392,Japan,True,1250532.32,yearly figure,181519400.98,1250532.32,1250532.32
+2024,Colombia,410,Rep. of Korea,True,10285648.0,yearly figure,857611692.93,10285648.0,10285648.0
+2024,Colombia,484,Mexico,True,3584481.86,yearly figure,453646137.54,3584481.86,3584481.86
+2024,Colombia,490,"Other Asia, nes",True,1833141.68,yearly figure,195240815.05,1833141.68,1833141.68
+2024,Colombia,504,Morocco,True,301780.8,yearly figure,28346273.27,301780.8,301780.8
+2024,Colombia,528,Netherlands,True,5034392.38,yearly figure,533821989.24,5034392.38,5034392.38
+2024,Colombia,591,Panama,True,62948.48,yearly figure,5487265.47,62948.48,62938.98
+2024,Colombia,604,Peru,True,161694.61,yearly figure,17926941.47,161694.61,161694.61
+2024,Colombia,616,Poland,True,2313569.3,yearly figure,236166915.27,2313569.3,2306569.3
+2024,Colombia,699,India,True,1566738.49,yearly figure,128979573.16,1566738.49,1565180.78
+2024,Colombia,705,Slovenia,True,78884.0,yearly figure,11167827.32,78884.0,78884.0
+2024,Colombia,724,Spain,True,1092744.26,yearly figure,138952454.61,1092744.26,1092738.26
+2024,Colombia,792,Türkiye,True,7513506.57,yearly figure,667596488.88,7513506.57,7513506.57
+2024,Colombia,804,Ukraine,True,49500.0,yearly figure,5212350.0,49500.0,49500.0
+2024,Colombia,826,United Kingdom,True,507196.84,yearly figure,51606515.15,507196.84,496256.26
+2024,Colombia,842,USA,True,1250037.31,yearly figure,164240594.85,1250037.31,1250037.31
+2024,Colombia,862,Venezuela,True,176.2,yearly figure,45650.42,176.2,166.0
+2025,Colombia,32,Argentina,True,328006.6,yearly figure,28577978.01,328006.6,328006.6
+2025,Colombia,56,Belgium,True,149511.08,yearly figure,13481314.82,149511.08,149511.08
+2025,Colombia,76,Brazil,True,3641974.653,yearly figure,358033989.73,3641974.653,3641959.023
+2025,Colombia,124,Canada,True,1589241.54,yearly figure,152311934.78,1589241.54,1589241.54
+2025,Colombia,152,Chile,True,4413860.151,yearly figure,357436879.28,4413860.151,4413856.151
+2025,Colombia,156,China,True,755124.86,yearly figure,56476038.15,755124.86,755124.86
+2025,Colombia,191,Croatia,True,334847.32,yearly figure,27228800.63,334847.32,334847.32
+2025,Colombia,192,Cuba,True,61.144,yearly figure,30345.0,61.144,50.0
+2025,Colombia,208,Denmark,True,120798.93,yearly figure,8370020.03,120798.93,120798.93
+2025,Colombia,214,Dominican Rep.,True,2059354.23,yearly figure,173531406.33,2059354.23,2059354.23
+2025,Colombia,251,France,True,137233.0,yearly figure,14294721.41,137233.0,137233.0
+2025,Colombia,266,Gabon,True,2000.0,yearly figure,204000.0,2000.0,2000.0
+2025,Colombia,276,Germany,True,909272.895,yearly figure,101498757.65,909272.895,909272.895
+2025,Colombia,300,Greece,True,10048.09,yearly figure,974664.73,10048.09,10048.09
+2025,Colombia,320,Guatemala,True,1502638.768,yearly figure,124648523.18,1502638.768,1502638.768
+2025,Colombia,360,Indonesia,True,60500.0,yearly figure,6924225.0,60500.0,60500.0
+2025,Colombia,376,Israel,True,897735.0,yearly figure,84890577.99,897735.0,897735.0
+2025,Colombia,392,Japan,True,880045.72,yearly figure,91957185.97,880045.72,880045.72
+2025,Colombia,404,Kenya,True,7007633.78,yearly figure,477696755.27,7007633.78,7007633.78
+2025,Colombia,454,Malawi,True,3202.375,yearly figure,718932.08,3202.375,3202.375
+2025,Colombia,484,Mexico,True,2017600.0,yearly figure,176572731.37,2017600.0,2017600.0
+2025,Colombia,490,"Other Asia, nes",True,2987230.8,yearly figure,276237146.55,2987230.8,2987227.8
+2025,Colombia,504,Morocco,True,1528436.68,yearly figure,114804236.74,1528436.68,1528436.68
+2025,Colombia,566,Nigeria,True,5475686.84,yearly figure,486650264.48,5475686.84,5475686.84
+2025,Colombia,591,Panama,True,62106.28,yearly figure,4623282.45,62106.28,62106.28
+2025,Colombia,604,Peru,True,231243.26,yearly figure,22579991.63,231243.26,231243.26
+2025,Colombia,616,Poland,True,1716339.89,yearly figure,150444125.61,1716339.89,1716339.89
+2025,Colombia,686,Senegal,True,32342.91,yearly figure,2222615.43,32342.91,32342.91
+2025,Colombia,699,India,True,2021866.76,yearly figure,123382997.91,2021866.76,2021866.76
+2025,Colombia,724,Spain,True,745067.06,yearly figure,75074359.72,745067.06,745067.06
+2025,Colombia,792,Türkiye,True,3699014.19,yearly figure,294945971.03,3699014.19,3699014.19
+2025,Colombia,804,Ukraine,True,87669.0,yearly figure,6284098.05,87669.0,87669.0
+2025,Colombia,818,Egypt,True,159301.23,yearly figure,10093238.29,159301.23,159301.23
+2025,Colombia,826,United Kingdom,True,418696.657,yearly figure,41598476.83,418696.657,418672.17
+2025,Colombia,838,Free Zones,False,1405369.74,yearly figure,188471880.98,1405369.74,1405344.74
+2025,Colombia,842,USA,True,405039.43,yearly figure,41770370.58,405039.43,405039.43
+2025,Colombia,862,Venezuela,True,37.33,yearly figure,14480.46,37.33,17.33
+2019,South Africa,24,Angola,True,44000.089,yearly figure,2972767.1,44000.089,44000.0
+2019,South Africa,32,Argentina,True,54670.0,yearly figure,3357629.27,54670.0,54670.0
+2019,South Africa,36,Australia,True,27619.519,yearly figure,2304936.02,27619.519,
+2019,South Africa,50,Bangladesh,True,1071049.0,yearly figure,52443460.16,1071049.0,1071049.0
+2019,South Africa,56,Belgium,True,77887.0,yearly figure,5114864.69,77887.0,77887.0
+2019,South Africa,72,Botswana,True,831.182,yearly figure,227848.27,831.183,432.86
+2019,South Africa,76,Brazil,True,463283.8,yearly figure,50626171.72,463283.8,
+2019,South Africa,100,Bulgaria,True,44000.0,yearly figure,3063608.72,44000.0,44000.0
+2019,South Africa,104,Myanmar,True,31850.0,yearly figure,2515696.61,31850.0,31850.0
+2019,South Africa,144,Sri Lanka,True,1727107.096,yearly figure,114722335.86,1727107.096,1727107.0
+2019,South Africa,156,China,True,42.099,yearly figure,10472.22,42.099,21.889
+2019,South Africa,178,Congo,True,172593.763,"yearly figure, estimated by Comtrade",11323031.22,161510.44,161209.0
+2019,South Africa,180,Dem. Rep. of the Congo,True,16779.006,yearly figure,1614171.56,16779.007,16500.12
+2019,South Africa,196,Cyprus,True,27.1,yearly figure,9906.28,27.1,19.0
+2019,South Africa,231,Ethiopia,True,103.198,yearly figure,36592.92,103.198,
+2019,South Africa,251,France,True,113520.011,yearly figure,7054060.77,113520.011,113500.0
+2019,South Africa,262,Djibouti,True,675560.0,yearly figure,41328168.66,675560.0,675560.0
+2019,South Africa,266,Gabon,True,0.24,yearly figure,184.73,0.24,
+2019,South Africa,276,Germany,True,0.32,yearly figure,141.76,0.32,0.16
+2019,South Africa,288,Ghana,True,0.126,yearly figure,1241.4,0.126,
+2019,South Africa,300,Greece,True,71500.0,yearly figure,4836300.49,71500.0,71500.0
+2019,South Africa,328,Guyana,True,145883.0,yearly figure,10054169.84,145883.0,145883.0
+2019,South Africa,360,Indonesia,True,19450.0,yearly figure,710060.76,19450.0,19450.0
+2019,South Africa,372,Ireland,True,590134.0,yearly figure,9513134.65,590134.0,590134.0
+2019,South Africa,376,Israel,True,340245.0,yearly figure,25785907.75,340245.0,340227.0
+2019,South Africa,380,Italy,True,0.05,yearly figure,81.78,0.05,
+2019,South Africa,392,Japan,True,310000.01,yearly figure,22050654.93,310000.01,310000.0
+2019,South Africa,400,Jordan,True,52500.0,yearly figure,2138173.58,52500.0,52500.0
+2019,South Africa,404,Kenya,True,565297.148,"yearly figure, estimated by Comtrade",40549738.0,551505.0,543005.0
+2019,South Africa,410,Rep. of Korea,True,3865600.06,yearly figure,249885407.24,3865600.06,3865588.0
+2019,South Africa,414,Kuwait,True,239136.0,yearly figure,13817939.34,239136.0,239136.0
+2019,South Africa,426,Lesotho,True,26642.215,yearly figure,2899603.12,26642.215,44.62
+2019,South Africa,450,Madagascar,True,504745.925,yearly figure,35547239.56,504745.925,504253.0
+2019,South Africa,454,Malawi,True,1.914,yearly figure,1140.04,1.915,
+2019,South Africa,458,Malaysia,True,643645.239,yearly figure,43685436.38,643645.239,637888.0
+2019,South Africa,478,Mauritania,True,46542.0,yearly figure,2704543.32,46542.0,46542.0
+2019,South Africa,480,Mauritius,True,514777.678,yearly figure,37264075.32,514777.678,514774.0
+2019,South Africa,490,"Other Asia, nes",True,1145645.001,yearly figure,73933764.36,1145645.001,1145645.0
+2019,South Africa,504,Morocco,True,461180.0,yearly figure,29749676.55,461180.0,461180.0
+2019,South Africa,508,Mozambique,True,1425691.218,"yearly figure, estimated by Comtrade",88080644.2,1310314.969,1296906.147
+2019,South Africa,512,Oman,True,2.8,yearly figure,3683.17,2.8,
+2019,South Africa,516,Namibia,True,2523.635,yearly figure,370665.13,2523.634,
+2019,South Africa,528,Netherlands,True,935032.001,yearly figure,43806552.2,935032.001,935032.0
+2019,South Africa,554,New Zealand,True,112.79,yearly figure,53473.67,112.789,
+2019,South Africa,566,Nigeria,True,51097.089,yearly figure,3683464.17,51097.089,51000.0
+2019,South Africa,586,Pakistan,True,11974718.0,yearly figure,769323273.76,11974718.0,11924098.0
+2019,South Africa,608,Philippines,True,310.0,yearly figure,53504.6,310.0,
+2019,South Africa,616,Poland,True,223805.0,yearly figure,12419058.02,223805.0,223805.0
+2019,South Africa,686,Senegal,True,497698.0,yearly figure,29992447.13,497698.0,497698.0
+2019,South Africa,690,Seychelles,True,132.899,yearly figure,70320.73,132.899,
+2019,South Africa,694,Sierra Leone,True,0.279,yearly figure,2014.89,0.279,
+2019,South Africa,699,India,True,42874573.501,"yearly figure, estimated by Comtrade",2488164821.93,38201456.399,42489540.0
+2019,South Africa,702,Singapore,True,347519.402,yearly figure,15580303.07,347519.402,
+2019,South Africa,704,Viet Nam,True,2613589.0,yearly figure,123372853.27,2613589.0,1464063.0
+2019,South Africa,716,Zimbabwe,True,2372.254,yearly figure,202964.33,2372.254,
+2019,South Africa,724,Spain,True,679011.031,yearly figure,51877063.16,679011.031,665336.0
+2019,South Africa,748,Eswatini,True,120413.875,yearly figure,8358164.71,120413.877,11682.84
+2019,South Africa,752,Sweden,True,678.699,yearly figure,368684.48,678.699,
+2019,South Africa,757,Switzerland,True,1078.665,yearly figure,588940.66,1078.665,
+2019,South Africa,764,Thailand,True,54.0,yearly figure,18044.59,54.0,
+2019,South Africa,784,United Arab Emirates,True,1294602.311,"yearly figure, estimated by Comtrade",80882950.59,1239821.323,1294584.0
+2019,South Africa,792,Türkiye,True,290807.0,yearly figure,17873228.46,290807.0,229507.0
+2019,South Africa,818,Egypt,True,211189.0,yearly figure,14454209.43,211189.0,211189.0
+2019,South Africa,826,United Kingdom,True,3.441,"yearly figure, estimated by Comtrade",190.33,0.854,0.85
+2019,South Africa,834,United Rep. of Tanzania,True,4.887,yearly figure,4459.02,4.887,
+2019,South Africa,839,Special Categories,False,35198.0,yearly figure,1912019.4,35198.0,35198.0
+2019,South Africa,842,USA,True,431572.136,"yearly figure, estimated by Comtrade",33429326.1,431571.105,409571.105
+2019,South Africa,887,Yemen,True,507091.0,yearly figure,34694695.89,507091.0,507091.0
+2019,South Africa,894,Zambia,True,165.085,"yearly figure, estimated by Comtrade",83739.01,165.947,
+2020,South Africa,24,Angola,True,21000.15,yearly figure,1066902.39,0.15,21000.0
+2020,South Africa,32,Argentina,True,89984.0,yearly figure,5681372.03,42735.0,89984.0
+2020,South Africa,36,Australia,True,1209.229,yearly figure,552380.52,919.609,
+2020,South Africa,50,Bangladesh,True,903663.0,yearly figure,39852346.09,687364.0,903663.0
+2020,South Africa,56,Belgium,True,88594.0,yearly figure,4802021.78,88594.0,88594.0
+2020,South Africa,72,Botswana,True,259.087,yearly figure,160624.6,233.993,
+2020,South Africa,76,Brazil,True,341799.02,yearly figure,24530639.67,288473.02,27500.0
+2020,South Africa,100,Bulgaria,True,88200.0,yearly figure,4350987.99,44000.0,88200.0
+2020,South Africa,104,Myanmar,True,33000.0,yearly figure,2119629.85,33000.0,33000.0
+2020,South Africa,144,Sri Lanka,True,2513112.0,yearly figure,154016222.0,2062544.0,2513112.0
+2020,South Africa,156,China,True,658800.0,yearly figure,29203020.54,10000.0,658800.0
+2020,South Africa,178,Congo,True,185952.0,yearly figure,10335711.92,185952.0,185952.0
+2020,South Africa,180,Dem. Rep. of the Congo,True,5256.171,yearly figure,319594.99,5256.172,101.52
+2020,South Africa,196,Cyprus,True,18.0,yearly figure,9273.66,18.0,
+2020,South Africa,204,Benin,True,40000.0,yearly figure,2451953.6,40000.0,40000.0
+2020,South Africa,251,France,True,165261.449,yearly figure,9942642.79,165219.009,165000.0
+2020,South Africa,262,Djibouti,True,504013.071,yearly figure,29362073.56,453660.071,504013.0
+2020,South Africa,276,Germany,True,75000.577,yearly figure,4241617.61,75000.577,75000.0
+2020,South Africa,288,Ghana,True,12.0,yearly figure,4413.52,12.0,
+2020,South Africa,360,Indonesia,True,0.016,yearly figure,30.65,0.016,
+2020,South Africa,372,Ireland,True,49500.0,yearly figure,2698948.26,49500.0,49500.0
+2020,South Africa,376,Israel,True,502282.0,yearly figure,28992700.42,332094.0,502282.0
+2020,South Africa,380,Italy,True,0.301,yearly figure,30.65,0.301,
+2020,South Africa,392,Japan,True,85000.0,yearly figure,4293817.32,85000.0,85000.0
+2020,South Africa,400,Jordan,True,59330.0,yearly figure,3637747.97,59330.0,59330.0
+2020,South Africa,404,Kenya,True,654373.0,yearly figure,37496939.27,654373.0,654355.0
+2020,South Africa,410,Rep. of Korea,True,1413355.0,yearly figure,78575170.52,1413355.0,1413255.0
+2020,South Africa,414,Kuwait,True,51395.0,yearly figure,1451594.84,51395.0,51395.0
+2020,South Africa,426,Lesotho,True,27763.453,yearly figure,2670692.07,26103.107,3551.57
+2020,South Africa,450,Madagascar,True,146619.455,yearly figure,10455447.13,89914.095,145900.0
+2020,South Africa,454,Malawi,True,7.512,yearly figure,7933.3,1.512,
+2020,South Africa,458,Malaysia,True,492027.782,yearly figure,32674203.74,418734.614,490538.0
+2020,South Africa,478,Mauritania,True,44000.0,yearly figure,3297971.38,44000.0,44000.0
+2020,South Africa,480,Mauritius,True,499916.783,yearly figure,31488085.6,463916.213,499916.0
+2020,South Africa,490,"Other Asia, nes",True,1040000.0,yearly figure,57188583.1,1040000.0,1040000.0
+2020,South Africa,504,Morocco,True,61941.0,yearly figure,3893026.19,61941.0,61941.0
+2020,South Africa,508,Mozambique,True,983251.284,"yearly figure, estimated by Comtrade",43490746.46,863136.744,968600.758
+2020,South Africa,516,Namibia,True,898.307,yearly figure,422069.36,865.893,0.04
+2020,South Africa,528,Netherlands,True,319719.0,yearly figure,16494753.69,319719.0,319719.0
+2020,South Africa,540,New Caledonia,True,20.2,yearly figure,8412.1,,
+2020,South Africa,554,New Zealand,True,378.573,yearly figure,170304.36,378.573,
+2020,South Africa,566,Nigeria,True,76554.378,yearly figure,5552948.7,49054.378,76500.0
+2020,South Africa,586,Pakistan,True,12098335.0,yearly figure,651772519.04,11021125.0,12098335.0
+2020,South Africa,598,Papua New Guinea,True,46740.0,yearly figure,1634114.22,46740.0,
+2020,South Africa,654,Saint Helena,True,1.893,yearly figure,882.46,1.893,
+2020,South Africa,686,Senegal,True,307536.0,yearly figure,15691955.76,263536.0,307536.0
+2020,South Africa,690,Seychelles,True,62.485,yearly figure,31653.62,62.485,
+2020,South Africa,699,India,True,38137678.0,yearly figure,1957975115.6,35177428.0,38033871.0
+2020,South Africa,704,Viet Nam,True,7478748.0,yearly figure,360004222.0,7155148.0,6593405.0
+2020,South Africa,716,Zimbabwe,True,97.327,yearly figure,50639.28,76.916,0.007
+2020,South Africa,724,Spain,True,7.365,"yearly figure, estimated by Comtrade",500.75,0.015,
+2020,South Africa,748,Eswatini,True,136334.236,yearly figure,8579368.79,127070.487,17897.045
+2020,South Africa,752,Sweden,True,1131.511,yearly figure,530468.02,1131.511,
+2020,South Africa,757,Switzerland,True,692.37,yearly figure,263744.76,692.37,
+2020,South Africa,764,Thailand,True,434.193,yearly figure,131638.71,379.388,
+2020,South Africa,768,Togo,True,46804.0,yearly figure,2453645.08,46804.0,46804.0
+2020,South Africa,784,United Arab Emirates,True,1603329.01,yearly figure,79513894.15,1603329.01,1603308.0
+2020,South Africa,792,Türkiye,True,1864729.0,yearly figure,92655046.54,1864729.0,1805700.0
+2020,South Africa,818,Egypt,True,71994.678,yearly figure,4635768.24,71994.678,71895.0
+2020,South Africa,826,United Kingdom,True,30.162,yearly figure,8651.72,30.161,0.011
+2020,South Africa,834,United Rep. of Tanzania,True,3.164,yearly figure,6308.08,3.164,
+2020,South Africa,839,Special Categories,False,59982.066,yearly figure,2854961.72,59982.066,59982.0
+2020,South Africa,842,USA,True,495021.059,yearly figure,34454880.86,405021.059,495021.059
+2020,South Africa,887,Yemen,True,432232.0,yearly figure,24729146.16,406232.0,432232.0
+2020,South Africa,894,Zambia,True,89.958,yearly figure,1426.55,80.359,
+2021,South Africa,24,Angola,True,30000.0,yearly figure,1716513.32,30000.0,30000.0
+2021,South Africa,36,Australia,True,737.644,yearly figure,351815.16,737.644,
+2021,South Africa,50,Bangladesh,True,996867.0,yearly figure,83943574.95,996867.0,996867.0
+2021,South Africa,56,Belgium,True,37.38,yearly figure,27722.91,37.38,
+2021,South Africa,72,Botswana,True,266.958,yearly figure,179795.65,266.96,0.155
+2021,South Africa,76,Brazil,True,375966.6,yearly figure,25412139.75,375966.6,
+2021,South Africa,100,Bulgaria,True,42775.0,yearly figure,3355514.43,42775.0,42775.0
+2021,South Africa,108,Burundi,True,536.0,yearly figure,25043.24,536.0,
+2021,South Africa,124,Canada,True,0.23,yearly figure,1611.38,0.23,
+2021,South Africa,144,Sri Lanka,True,1786721.0,yearly figure,201106584.89,1786721.0,1786721.0
+2021,South Africa,156,China,True,6516582.85,sum of months,580722631.22,6516582.85,6085551.0
+2021,South Africa,178,Congo,True,162141.0,yearly figure,14610328.67,162141.0,162141.0
+2021,South Africa,180,Dem. Rep. of the Congo,True,40826.44,yearly figure,3767819.84,40826.44,40750.0
+2021,South Africa,196,Cyprus,True,20.75,yearly figure,6365.59,20.75,20.75
+2021,South Africa,204,Benin,True,79019.0,yearly figure,7309181.27,79019.0,79019.0
+2021,South Africa,208,Denmark,True,55000.0,yearly figure,8228492.51,55000.0,55000.0
+2021,South Africa,251,France,True,80385.1,yearly figure,7950346.66,80385.1,79321.58
+2021,South Africa,262,Djibouti,True,375295.0,yearly figure,37628406.28,375295.0,375295.0
+2021,South Africa,276,Germany,True,72.9,yearly figure,27130.3,72.9,
+2021,South Africa,288,Ghana,True,27512.64,yearly figure,2948386.82,27512.64,
+2021,South Africa,300,Greece,True,56.75,yearly figure,28137.16,56.75,
+2021,South Africa,324,Guinea,True,9.253,yearly figure,6206.1,9.253,
+2021,South Africa,344,"China, Hong Kong SAR",True,0.02,yearly figure,426.76,0.02,
+2021,South Africa,372,Ireland,True,144272.0,yearly figure,17206033.27,144272.0,144272.0
+2021,South Africa,376,Israel,True,831320.771,yearly figure,101005772.76,831320.771,831302.0
+2021,South Africa,380,Italy,True,470627.0,yearly figure,68197714.14,470627.0,470627.0
+2021,South Africa,392,Japan,True,207694.0,yearly figure,32950715.69,207694.0,207694.0
+2021,South Africa,400,Jordan,True,27346.0,yearly figure,2233872.92,27346.0,27346.0
+2021,South Africa,404,Kenya,True,297094.63,yearly figure,27241217.26,297094.63,297085.0
+2021,South Africa,410,Rep. of Korea,True,3218830.874,yearly figure,366217850.69,3218830.874,3218530.0
+2021,South Africa,414,Kuwait,True,102888.789,yearly figure,7066363.96,102888.789,102875.0
+2021,South Africa,426,Lesotho,True,29742.2,yearly figure,2955943.65,29742.199,7384.975
+2021,South Africa,450,Madagascar,True,428141.38,yearly figure,50455538.61,428141.38,427349.0
+2021,South Africa,454,Malawi,True,2.61,yearly figure,2974.76,2.61,2.3
+2021,South Africa,458,Malaysia,True,784522.496,yearly figure,92169328.18,784522.496,782477.0
+2021,South Africa,480,Mauritius,True,690097.072,yearly figure,70360114.57,690097.072,690053.0
+2021,South Africa,490,"Other Asia, nes",True,1816980.0,yearly figure,222922471.09,1816980.0,1816980.0
+2021,South Africa,504,Morocco,True,583444.0,yearly figure,86294488.38,583444.0,515429.0
+2021,South Africa,508,Mozambique,True,2333999.237,yearly figure,182546062.22,2333999.237,2137754.602
+2021,South Africa,516,Namibia,True,1882.272,yearly figure,642064.05,1882.271,936.98
+2021,South Africa,528,Netherlands,True,1699923.22,yearly figure,177159190.88,1699923.22,1693577.0
+2021,South Africa,554,New Zealand,True,156.986,yearly figure,72322.03,156.985,
+2021,South Africa,566,Nigeria,True,72.686,yearly figure,16660.49,72.686,
+2021,South Africa,586,Pakistan,True,12098349.0,yearly figure,1078087178.49,12098349.0,12015849.0
+2021,South Africa,608,Philippines,True,54100.0,yearly figure,2386599.23,54100.0,54100.0
+2021,South Africa,616,Poland,True,0.125,yearly figure,33.83,0.125,
+2021,South Africa,642,Romania,True,244.253,yearly figure,87777.06,244.253,
+2021,South Africa,654,Saint Helena,True,0.53,yearly figure,1216.28,0.53,
+2021,South Africa,682,Saudi Arabia,True,575.52,yearly figure,75871.6,575.52,
+2021,South Africa,686,Senegal,True,336157.0,yearly figure,30082880.26,336157.0,294107.0
+2021,South Africa,690,Seychelles,True,877.042,yearly figure,81241.16,877.042,856.74
+2021,South Africa,699,India,True,25199654.0,yearly figure,2089827834.71,25199654.0,24896800.0
+2021,South Africa,702,Singapore,True,50000.0,yearly figure,3992779.27,50000.0,50000.0
+2021,South Africa,704,Viet Nam,True,1152764.0,yearly figure,71795465.33,1152764.0,762514.0
+2021,South Africa,716,Zimbabwe,True,117.555,"yearly figure, estimated by Comtrade",60896.18,70.804,
+2021,South Africa,724,Spain,True,33000.0,sum of months,2041293.85,33000.0,
+2021,South Africa,748,Eswatini,True,136757.093,yearly figure,8638483.91,136757.094,16610.35
+2021,South Africa,752,Sweden,True,1827.508,yearly figure,965710.99,1827.508,
+2021,South Africa,757,Switzerland,True,60415.41,yearly figure,5358129.25,60415.41,48144.4
+2021,South Africa,760,Syria,True,2735.52,yearly figure,343688.79,2735.52,
+2021,South Africa,764,Thailand,True,52819.98,yearly figure,1923086.19,52819.98,
+2021,South Africa,784,United Arab Emirates,True,1286501.084,"yearly figure, estimated by Comtrade",113392724.25,1170409.952,1285819.0
+2021,South Africa,792,Türkiye,True,171954.0,yearly figure,16505184.74,171954.0,53519.0
+2021,South Africa,818,Egypt,True,105616.1,yearly figure,9895677.67,105616.1,105562.0
+2021,South Africa,826,United Kingdom,True,146.134,"yearly figure, estimated by Comtrade",48386.53,142.881,
+2021,South Africa,834,United Rep. of Tanzania,True,4.983,sum of months,6526.7,4.983,
+2021,South Africa,839,Special Categories,False,35.53,yearly figure,1765.04,35.53,34.96
+2021,South Africa,842,USA,True,687351.25,yearly figure,67776261.7,687351.25,535462.0
+2021,South Africa,887,Yemen,True,361991.0,yearly figure,32638989.91,361991.0,361991.0
+2021,South Africa,894,Zambia,True,222.772,yearly figure,55070.49,222.772,
+2022,South Africa,24,Angola,True,0.043,yearly figure,248.47,0.043,
+2022,South Africa,36,Australia,True,389.168,yearly figure,163712.89,389.168,
+2022,South Africa,48,Bahrain,True,35843.0,yearly figure,3517333.87,35843.0,
+2022,South Africa,50,Bangladesh,True,251747.0,yearly figure,38687913.11,251747.0,251747.0
+2022,South Africa,56,Belgium,True,1023393.0,yearly figure,206162669.67,1023393.0,397360.0
+2022,South Africa,72,Botswana,True,234.679,yearly figure,123991.82,234.68,74.0
+2022,South Africa,76,Brazil,True,424952.7,yearly figure,74510420.84,424952.7,70372.0
+2022,South Africa,100,Bulgaria,True,55000.0,yearly figure,14177207.98,55000.0,55000.0
+2022,South Africa,124,Canada,True,0.068,yearly figure,244.56,0.068,
+2022,South Africa,144,Sri Lanka,True,1226920.0,yearly figure,245932439.92,1226920.0,1226920.0
+2022,South Africa,156,China,True,884151.332,yearly figure,144003773.44,884151.332,577480.44
+2022,South Africa,178,Congo,True,161337.0,yearly figure,29435729.26,161337.0,86578.0
+2022,South Africa,180,Dem. Rep. of the Congo,True,42880.349,yearly figure,7015283.79,42880.349,22500.0
+2022,South Africa,196,Cyprus,True,20.28,yearly figure,6012.04,20.28,20.28
+2022,South Africa,203,Czechia,True,0.036,yearly figure,6.11,0.036,
+2022,South Africa,204,Benin,True,40850.0,yearly figure,3816347.24,40850.0,40850.0
+2022,South Africa,208,Denmark,True,1243652.0,yearly figure,270608649.22,1243652.0,1164570.0
+2022,South Africa,231,Ethiopia,True,45.011,yearly figure,15166.74,45.011,
+2022,South Africa,251,France,True,1194008.206,yearly figure,270897018.76,1194008.206,1193904.38
+2022,South Africa,262,Djibouti,True,155810.896,yearly figure,31802294.82,155810.896,155790.0
+2022,South Africa,276,Germany,True,1656862.861,"yearly figure, estimated by Comtrade",378991453.17,1232217.557,1462936.015
+2022,South Africa,288,Ghana,True,60391.373,yearly figure,7569229.93,60391.373,32891.0
+2022,South Africa,360,Indonesia,True,1.261,"yearly figure, estimated by Comtrade",178.84,0.001,
+2022,South Africa,364,Iran,True,167731.0,yearly figure,10285207.46,167731.0,84731.0
+2022,South Africa,372,Ireland,True,127492.0,yearly figure,31610060.9,127492.0,127492.0
+2022,South Africa,376,Israel,True,664170.978,yearly figure,184502431.36,664170.978,664152.002
+2022,South Africa,380,Italy,True,3091981.838,yearly figure,889104315.37,3091981.838,3004816.013
+2022,South Africa,392,Japan,True,1233889.712,yearly figure,279294627.7,1233889.712,1233851.0
+2022,South Africa,400,Jordan,True,54463.0,yearly figure,4489960.33,54463.0,54463.0
+2022,South Africa,404,Kenya,True,310540.179,yearly figure,45299108.24,310540.179,212558.0
+2022,South Africa,410,Rep. of Korea,True,6503262.019,yearly figure,1420336684.34,6503262.019,6503262.017
+2022,South Africa,414,Kuwait,True,51718.0,yearly figure,6399257.37,51718.0,51718.0
+2022,South Africa,426,Lesotho,True,23244.477,yearly figure,2515910.69,23244.477,1453.306
+2022,South Africa,428,Latvia,True,77780.0,yearly figure,13279895.85,77780.0,77780.0
+2022,South Africa,450,Madagascar,True,510801.575,yearly figure,127950306.01,510801.575,509932.0
+2022,South Africa,454,Malawi,True,1.735,yearly figure,661.29,1.735,
+2022,South Africa,458,Malaysia,True,1004819.013,yearly figure,262672832.43,1004819.013,1004799.013
+2022,South Africa,470,Malta,True,79210.0,yearly figure,22991315.46,79210.0,79210.0
+2022,South Africa,480,Mauritius,True,2165284.322,yearly figure,283662037.65,2165284.322,1627195.82
+2022,South Africa,490,"Other Asia, nes",True,2149778.848,yearly figure,481023279.16,2149778.848,2149523.003
+2022,South Africa,504,Morocco,True,1903402.0,yearly figure,372267990.28,1903402.0,1549728.0
+2022,South Africa,508,Mozambique,True,5033684.269,yearly figure,670683029.22,5033684.269,4658288.82
+2022,South Africa,512,Oman,True,10000.0,yearly figure,2441569.47,10000.0,
+2022,South Africa,516,Namibia,True,5677.628,yearly figure,965393.7,5677.627,455.001
+2022,South Africa,528,Netherlands,True,7735765.45,yearly figure,1684532780.15,7735765.45,6019433.012
+2022,South Africa,554,New Zealand,True,126.091,yearly figure,63730.33,126.092,
+2022,South Africa,566,Nigeria,True,44298.146,yearly figure,5135790.14,44298.146,0.002
+2022,South Africa,579,Norway,True,6495.0,yearly figure,2321889.69,6495.0,
+2022,South Africa,586,Pakistan,True,3657534.0,yearly figure,613576234.63,3657534.0,3441130.0
+2022,South Africa,616,Poland,True,1831711.108,yearly figure,325485437.37,1831711.108,1265198.0
+2022,South Africa,642,Romania,True,254.4,yearly figure,94479.26,254.4,
+2022,South Africa,654,Saint Helena,True,74.0,yearly figure,13193.81,74.0,69.9
+2022,South Africa,678,Sao Tome and Principe,True,0.4,yearly figure,156.7,0.4,
+2022,South Africa,682,Saudi Arabia,True,16817.246,yearly figure,3354795.67,16817.246,
+2022,South Africa,686,Senegal,True,451945.001,yearly figure,66744307.46,451945.001,410430.0
+2022,South Africa,690,Seychelles,True,98.55,yearly figure,56154.39,98.55,
+2022,South Africa,694,Sierra Leone,True,,none,102.41,0.0,
+2022,South Africa,699,India,True,20732242.006,yearly figure,3126300346.44,19208842.002,18917809.0
+2022,South Africa,702,Singapore,True,55000.0,yearly figure,7314060.31,55000.0,55000.0
+2022,South Africa,704,Viet Nam,True,67500.0,yearly figure,16167182.5,67500.0,67500.0
+2022,South Africa,716,Zimbabwe,True,266.413,"yearly figure, estimated by Comtrade",77756.26,259.943,
+2022,South Africa,724,Spain,True,716871.54,yearly figure,121935795.42,716871.54,554910.0
+2022,South Africa,729,Sudan,True,18.43,yearly figure,23233.27,18.43,
+2022,South Africa,748,Eswatini,True,214224.155,yearly figure,10931064.12,214224.156,29923.49
+2022,South Africa,752,Sweden,True,44264.14,yearly figure,8645767.5,44264.14,
+2022,South Africa,757,Switzerland,True,161607.12,yearly figure,25620558.97,161607.12,128635.12
+2022,South Africa,760,Syria,True,2807.655,yearly figure,487371.32,2807.655,
+2022,South Africa,764,Thailand,True,193.809,yearly figure,67674.98,193.809,
+2022,South Africa,768,Togo,True,47300.0,yearly figure,40787756.12,47300.0,47300.0
+2022,South Africa,784,United Arab Emirates,True,383700.924,yearly figure,71860453.93,383700.924,295145.371
+2022,South Africa,792,Türkiye,True,213355.031,yearly figure,58501563.92,213355.031,213355.0
+2022,South Africa,800,Uganda,True,0.432,yearly figure,153.34,0.432,
+2022,South Africa,804,Ukraine,True,132693.0,yearly figure,11672661.97,132693.0,39130.0
+2022,South Africa,818,Egypt,True,59381.0,yearly figure,4686512.71,59381.0,10031.0
+2022,South Africa,826,United Kingdom,True,822864.962,yearly figure,192859773.8,822864.961,767785.0
+2022,South Africa,834,United Rep. of Tanzania,True,,none,2797.22,0.0,
+2022,South Africa,842,USA,True,472996.843,yearly figure,116042932.71,472996.843,412950.001
+2022,South Africa,887,Yemen,True,164877.0,yearly figure,28419337.8,164877.0,164877.0
+2022,South Africa,894,Zambia,True,215.74,yearly figure,16221.9,215.74,
+2023,South Africa,10,Antarctica,True,30000.0,yearly figure,4114327.83,30000.0,30000.0
+2023,South Africa,24,Angola,True,0.087,yearly figure,377.72,0.087,
+2023,South Africa,36,Australia,True,303.576,yearly figure,159873.33,303.575,
+2023,South Africa,50,Bangladesh,True,741906.0,yearly figure,57233816.47,735371.0,568006.0
+2023,South Africa,56,Belgium,True,201953.205,yearly figure,24446048.83,201844.265,136525.0
+2023,South Africa,72,Botswana,True,204.995,yearly figure,122324.78,207.681,
+2023,South Africa,76,Brazil,True,527365.8,yearly figure,69259446.91,532631.8,213696.0
+2023,South Africa,100,Bulgaria,True,97073.0,yearly figure,8664288.91,97073.0,97073.0
+2023,South Africa,120,Cameroon,True,34.08,yearly figure,2307.07,34.08,
+2023,South Africa,144,Sri Lanka,True,604527.0,yearly figure,83845837.07,603923.0,604527.0
+2023,South Africa,156,China,True,1172224.75,yearly figure,132700170.13,1161702.17,1171304.97
+2023,South Africa,178,Congo,True,101873.8,yearly figure,12059455.85,101873.8,98952.0
+2023,South Africa,180,Dem. Rep. of the Congo,True,98863.838,yearly figure,10992019.4,98863.838,44000.0
+2023,South Africa,196,Cyprus,True,20.0,yearly figure,4877.98,20.16,20.0
+2023,South Africa,208,Denmark,True,529544.76,yearly figure,51878325.23,529369.06,498586.56
+2023,South Africa,231,Ethiopia,True,54.007,yearly figure,16228.73,54.007,0.001
+2023,South Africa,251,France,True,449739.246,yearly figure,61053840.87,449675.246,363697.0
+2023,South Africa,262,Djibouti,True,468289.0,yearly figure,52876087.75,468811.0,468181.0
+2023,South Africa,276,Germany,True,1037914.754,yearly figure,126403951.5,1034454.754,1036416.0
+2023,South Africa,288,Ghana,True,1.042,yearly figure,322.65,1.042,
+2023,South Africa,324,Guinea,True,0.013,yearly figure,44.99,0.013,
+2023,South Africa,328,Guyana,True,61119.0,yearly figure,7079622.67,61119.0,61119.0
+2023,South Africa,344,"China, Hong Kong SAR",True,35.8,yearly figure,931.37,35.8,
+2023,South Africa,360,Indonesia,True,0.005,yearly figure,0.05,0.005,0.005
+2023,South Africa,364,Iran,True,110645.0,yearly figure,11854754.06,114997.0,110645.0
+2023,South Africa,372,Ireland,True,74500.004,yearly figure,9039735.11,74442.004,74500.0
+2023,South Africa,376,Israel,True,534678.829,yearly figure,78748035.16,537909.829,534661.01
+2023,South Africa,380,Italy,True,2273206.251,"yearly figure, estimated by Comtrade",297239488.53,1942944.352,
+2023,South Africa,392,Japan,True,3154511.033,yearly figure,395552811.85,3126438.033,3154511.0
+2023,South Africa,404,Kenya,True,661127.006,yearly figure,72391007.8,661179.007,364189.0
+2023,South Africa,410,Rep. of Korea,True,6235358.027,yearly figure,676211948.48,6165238.027,6149508.021
+2023,South Africa,426,Lesotho,True,25506.512,yearly figure,3083788.13,25472.072,1307.44
+2023,South Africa,428,Latvia,True,0.002,yearly figure,0.11,0.002,
+2023,South Africa,446,"China, Macao SAR",True,105.4,yearly figure,11087.6,105.4,105.4
+2023,South Africa,450,Madagascar,True,336625.88,yearly figure,37375404.44,336353.88,336340.0
+2023,South Africa,454,Malawi,True,14.307,yearly figure,9883.45,14.307,
+2023,South Africa,458,Malaysia,True,759496.023,yearly figure,104360971.03,759565.023,759496.005
+2023,South Africa,480,Mauritius,True,1657825.6,yearly figure,164878060.69,1595325.22,1479820.94
+2023,South Africa,490,"Other Asia, nes",True,3581374.826,yearly figure,386618895.83,4269207.886,3581224.005
+2023,South Africa,504,Morocco,True,663792.46,yearly figure,78195291.52,663770.46,663792.46
+2023,South Africa,508,Mozambique,True,5161349.876,"yearly figure, estimated by Comtrade",441270395.31,5092924.728,4456377.8
+2023,South Africa,512,Oman,True,473.284,yearly figure,131642.32,473.284,
+2023,South Africa,516,Namibia,True,1325.749,yearly figure,726184.81,1289.568,4.064
+2023,South Africa,528,Netherlands,True,2739321.062,yearly figure,326650993.05,2713870.063,2011576.075
+2023,South Africa,554,New Zealand,True,65.834,yearly figure,31759.36,65.834,
+2023,South Africa,566,Nigeria,True,18.0,yearly figure,5043.89,18.0,
+2023,South Africa,579,Norway,True,36.38,yearly figure,2843.32,,
+2023,South Africa,586,Pakistan,True,1766593.54,yearly figure,170932272.93,1819399.04,1355874.93
+2023,South Africa,591,Panama,True,47.3,yearly figure,3899.68,47.3,
+2023,South Africa,616,Poland,True,244974.189,yearly figure,30325809.6,244974.289,185721.0
+2023,South Africa,620,Portugal,True,85050.57,yearly figure,8439204.79,85050.57,35.53
+2023,South Africa,642,Romania,True,33286.15,yearly figure,3024326.59,33286.15,
+2023,South Africa,682,Saudi Arabia,True,85546.06,yearly figure,13765449.2,85546.06,
+2023,South Africa,686,Senegal,True,491634.54,yearly figure,45880589.27,489982.68,303589.0
+2023,South Africa,690,Seychelles,True,11000.0,yearly figure,1038190.38,23200.0,
+2023,South Africa,699,India,True,30275549.025,yearly figure,3155773716.94,30029893.025,25858330.015
+2023,South Africa,702,Singapore,True,52966.0,yearly figure,5282176.16,52966.0,
+2023,South Africa,704,Viet Nam,True,2046060.9,sum of months,179253879.76,2046060.9,1603538.0
+2023,South Africa,705,Slovenia,True,0.004,yearly figure,0.87,0.004,
+2023,South Africa,716,Zimbabwe,True,139.795,"yearly figure, estimated by Comtrade",118148.41,114.46,
+2023,South Africa,724,Spain,True,403365.503,yearly figure,42197964.13,405016.503,277534.001
+2023,South Africa,748,Eswatini,True,265806.915,yearly figure,15468811.81,269397.387,30633.53
+2023,South Africa,752,Sweden,True,342.9,yearly figure,192234.64,342.9,
+2023,South Africa,757,Switzerland,True,1603068.19,yearly figure,134790076.51,1581863.69,401259.26
+2023,South Africa,760,Syria,True,312.0,yearly figure,53267.59,312.0,
+2023,South Africa,764,Thailand,True,217554.754,yearly figure,18413555.06,212754.754,217110.005
+2023,South Africa,768,Togo,True,46200.0,yearly figure,4059035.71,46200.0,46200.0
+2023,South Africa,784,United Arab Emirates,True,1546172.102,yearly figure,158977305.29,1536424.002,1095929.585
+2023,South Africa,792,Türkiye,True,55500.004,yearly figure,5264160.14,55500.005,
+2023,South Africa,818,Egypt,True,0.0,yearly figure,44.93,0.0,
+2023,South Africa,826,United Kingdom,True,205935.447,yearly figure,27846946.2,205665.447,149044.052
+2023,South Africa,834,United Rep. of Tanzania,True,28.109,"yearly figure, estimated by Comtrade",21511.64,15.312,
+2023,South Africa,839,Special Categories,False,139.7,yearly figure,11197.68,139.7,139.7
+2023,South Africa,842,USA,True,209627.052,yearly figure,35013371.14,209597.052,146127.016
+2023,South Africa,887,Yemen,True,133280.0,yearly figure,16604517.76,133280.0,79500.0
+2023,South Africa,894,Zambia,True,279.117,yearly figure,23102.02,279.117,
+2024,South Africa,24,Angola,True,1.868,yearly figure,3511.39,1.868,
+2024,South Africa,36,Australia,True,193.518,yearly figure,66358.92,193.518,
+2024,South Africa,48,Bahrain,True,59750.0,yearly figure,4735638.09,59750.0,59750.0
+2024,South Africa,50,Bangladesh,True,903352.0,yearly figure,62939683.99,903352.0,738277.0
+2024,South Africa,56,Belgium,True,55000.0,yearly figure,4591561.08,55000.0,
+2024,South Africa,72,Botswana,True,154.828,yearly figure,117322.12,154.828,
+2024,South Africa,76,Brazil,True,212400.055,yearly figure,24793318.32,212400.055,
+2024,South Africa,116,Cambodia,True,215951.0,yearly figure,16489592.53,215951.0,54840.0
+2024,South Africa,120,Cameroon,True,0.054,yearly figure,266.41,0.054,
+2024,South Africa,124,Canada,True,75152.0,yearly figure,8481681.48,75152.0,75152.0
+2024,South Africa,156,China,True,501408.831,"yearly figure, estimated by Comtrade",53394801.39,336395.015,501395.005
+2024,South Africa,178,Congo,True,114705.325,yearly figure,11113116.13,114705.325,93500.0
+2024,South Africa,180,Dem. Rep. of the Congo,True,145782.12,yearly figure,14529325.87,145782.12,103751.0
+2024,South Africa,231,Ethiopia,True,0.005,yearly figure,0.06,0.005,
+2024,South Africa,251,France,True,127948.03,yearly figure,10886717.28,127948.03,127948.0
+2024,South Africa,262,Djibouti,True,194995.0,yearly figure,19050180.96,194995.0,194995.0
+2024,South Africa,276,Germany,True,1059208.874,yearly figure,102934044.27,1059208.874,1058218.132
+2024,South Africa,288,Ghana,True,13.308,yearly figure,15454.27,13.308,
+2024,South Africa,300,Greece,True,20.4,yearly figure,10158.79,20.4,
+2024,South Africa,324,Guinea,True,0.005,yearly figure,29.9,0.005,
+2024,South Africa,360,Indonesia,True,86.84,yearly figure,7340.69,86.84,0.015
+2024,South Africa,372,Ireland,True,80000.001,yearly figure,8023214.52,80000.001,80000.0
+2024,South Africa,376,Israel,True,722396.016,yearly figure,72954884.62,722396.016,722396.005
+2024,South Africa,380,Italy,True,536199.48,yearly figure,65961498.73,536199.48,525716.306
+2024,South Africa,392,Japan,True,3711617.011,yearly figure,377719720.75,3711617.011,3711617.005
+2024,South Africa,404,Kenya,True,591680.12,yearly figure,51605124.86,591680.12,398649.0
+2024,South Africa,410,Rep. of Korea,True,5796625.056,yearly figure,528089677.74,5796625.056,5745025.025
+2024,South Africa,414,Kuwait,True,103762.0,yearly figure,8679682.35,103762.0,103762.0
+2024,South Africa,426,Lesotho,True,22274.829,"yearly figure, estimated by Comtrade",2645002.47,22270.452,642.223
+2024,South Africa,428,Latvia,True,0.005,yearly figure,0.06,0.005,
+2024,South Africa,430,Liberia,True,0.04,yearly figure,0.06,0.04,
+2024,South Africa,450,Madagascar,True,396945.455,yearly figure,38989086.05,396945.455,396497.01
+2024,South Africa,454,Malawi,True,3.614,yearly figure,8692.29,3.614,
+2024,South Africa,458,Malaysia,True,633255.055,yearly figure,60719426.39,633255.055,633255.04
+2024,South Africa,480,Mauritius,True,788359.004,yearly figure,80761713.68,788359.004,787094.0
+2024,South Africa,490,"Other Asia, nes",True,2286520.099,yearly figure,218776446.21,2286520.099,2286520.015
+2024,South Africa,504,Morocco,True,588649.0,yearly figure,61151094.78,588649.0,588649.0
+2024,South Africa,508,Mozambique,True,2105695.281,yearly figure,158629797.35,2105695.281,1630071.06
+2024,South Africa,512,Oman,True,4603.579,yearly figure,2671655.1,4603.579,
+2024,South Africa,516,Namibia,True,2072.587,yearly figure,789505.56,2072.586,0.004
+2024,South Africa,528,Netherlands,True,1979095.28,yearly figure,196479660.12,1979095.279,1761967.235
+2024,South Africa,554,New Zealand,True,73.587,yearly figure,39922.29,73.587,
+2024,South Africa,566,Nigeria,True,55.301,yearly figure,23096.94,55.301,
+2024,South Africa,586,Pakistan,True,3375297.41,yearly figure,294955047.7,3375297.41,3031060.25
+2024,South Africa,616,Poland,True,82501.606,"yearly figure, estimated by Comtrade",6120666.0,82500.011,
+2024,South Africa,620,Portugal,True,1396.74,yearly figure,138160.09,1396.74,
+2024,South Africa,634,Qatar,True,72.0,yearly figure,12755.16,72.0,
+2024,South Africa,642,Romania,True,147.68,yearly figure,63658.02,147.68,
+2024,South Africa,682,Saudi Arabia,True,55465.915,yearly figure,7270160.88,55465.915,25698.0
+2024,South Africa,686,Senegal,True,371205.0,yearly figure,29446212.87,371205.0,187135.0
+2024,South Africa,690,Seychelles,True,0.08,yearly figure,434.78,0.08,
+2024,South Africa,699,India,True,32455066.678,yearly figure,2780458353.6,32455066.677,29978130.031
+2024,South Africa,702,Singapore,True,152115.0,yearly figure,12990068.77,152115.0,152115.0
+2024,South Africa,704,Viet Nam,True,4529078.0,sum of months,410235810.3,4529078.0,4380166.0
+2024,South Africa,705,Slovenia,True,0.001,yearly figure,0.27,0.001,
+2024,South Africa,716,Zimbabwe,True,109.42,yearly figure,35363.96,109.42,
+2024,South Africa,724,Spain,True,256976.682,yearly figure,27361567.16,256976.682,179.18
+2024,South Africa,748,Eswatini,True,123465.791,yearly figure,9057774.53,123465.79,13963.72
+2024,South Africa,752,Sweden,True,8424.567,yearly figure,1970362.33,8424.567,
+2024,South Africa,757,Switzerland,True,2166966.954,yearly figure,153033750.57,2166966.955,1636703.147
+2024,South Africa,764,Thailand,True,20727.045,yearly figure,2599144.77,20727.045,20000.0
+2024,South Africa,784,United Arab Emirates,True,2145366.131,yearly figure,187082977.08,2145366.131,1715401.615
+2024,South Africa,792,Türkiye,True,181499.029,yearly figure,16864764.42,181499.029,181499.02
+2024,South Africa,826,United Kingdom,True,371270.291,"yearly figure, estimated by Comtrade",36047120.26,371269.662,371075.001
+2024,South Africa,834,United Rep. of Tanzania,True,6.324,"yearly figure, estimated by Comtrade",1885.46,0.8,0.003
+2024,South Africa,839,Special Categories,False,759.846,yearly figure,51030.09,759.846,416.49
+2024,South Africa,842,USA,True,66906.262,yearly figure,7092611.71,66906.262,66610.0
+2024,South Africa,887,Yemen,True,386153.0,yearly figure,38521380.87,386153.0,287100.0
+2024,South Africa,894,Zambia,True,11.939,yearly figure,3543.25,11.939,
+2025,South Africa,4,Afghanistan,True,51506.0,yearly figure,2981719.55,51506.0,51506.0
+2025,South Africa,36,Australia,True,318.237,yearly figure,125747.43,317.038,0.32
+2025,South Africa,48,Bahrain,True,161270.0,yearly figure,12269125.26,161270.0,161270.0
+2025,South Africa,50,Bangladesh,True,1227105.0,yearly figure,66902250.72,1227105.0,1227105.0
+2025,South Africa,56,Belgium,True,74752.031,yearly figure,5041673.82,74752.031,74752.0
+2025,South Africa,72,Botswana,True,123.113,yearly figure,95912.19,123.114,
+2025,South Africa,76,Brazil,True,288638.257,yearly figure,31533950.54,288638.257,
+2025,South Africa,100,Bulgaria,True,186109.002,yearly figure,9356180.5,186109.002,152509.0
+2025,South Africa,112,Belarus,True,32924.0,yearly figure,1983917.43,32924.0,32924.0
+2025,South Africa,116,Cambodia,True,424347.0,yearly figure,29737899.81,424347.0,370516.0
+2025,South Africa,124,Canada,True,0.009,yearly figure,0.28,0.009,
+2025,South Africa,144,Sri Lanka,True,236714.0,yearly figure,15899321.01,236714.0,236714.0
+2025,South Africa,156,China,True,687566.352,yearly figure,61315402.51,687566.352,687566.024
+2025,South Africa,178,Congo,True,106592.0,yearly figure,6341719.11,106592.0,106592.0
+2025,South Africa,180,Dem. Rep. of the Congo,True,211234.243,yearly figure,17663843.08,211234.243,153379.0
+2025,South Africa,196,Cyprus,True,3.32,yearly figure,1707.47,3.32,
+2025,South Africa,204,Benin,True,44000.0,yearly figure,3935734.23,44000.0,44000.0
+2025,South Africa,251,France,True,100914.005,yearly figure,9209843.52,100914.005,100914.005
+2025,South Africa,262,Djibouti,True,181597.0,yearly figure,17341240.87,181597.0,181597.0
+2025,South Africa,276,Germany,True,812584.041,yearly figure,72700120.29,812591.885,812289.0
+2025,South Africa,288,Ghana,True,17.019,yearly figure,17055.22,17.019,
+2025,South Africa,344,"China, Hong Kong SAR",True,37.982,yearly figure,8418.8,37.982,
+2025,South Africa,360,Indonesia,True,34033.982,"yearly figure, estimated by Comtrade",2758079.36,34034.252,34008.812
+2025,South Africa,376,Israel,True,1856560.716,yearly figure,157721069.54,1856560.716,1856542.0
+2025,South Africa,380,Italy,True,442078.495,yearly figure,42401834.78,442078.495,418406.025
+2025,South Africa,384,Côte d'Ivoire,True,24628.001,yearly figure,2112147.19,24628.001,
+2025,South Africa,392,Japan,True,3073810.005,yearly figure,245114010.59,3073810.005,3073810.0
+2025,South Africa,400,Jordan,True,51177.0,yearly figure,2682332.17,51177.0,51177.0
+2025,South Africa,404,Kenya,True,780080.005,yearly figure,63263181.88,780080.005,780080.0
+2025,South Africa,410,Rep. of Korea,True,4132068.025,yearly figure,317936945.47,4132068.025,4074068.0
+2025,South Africa,414,Kuwait,True,100083.0,yearly figure,6611362.24,100083.0,100083.0
+2025,South Africa,426,Lesotho,True,23880.94,yearly figure,2960537.76,23880.939,602.431
+2025,South Africa,450,Madagascar,True,421857.86,yearly figure,34965906.52,421857.86,421573.0
+2025,South Africa,454,Malawi,True,7.558,yearly figure,15051.9,7.558,
+2025,South Africa,458,Malaysia,True,539527.065,yearly figure,45853861.02,539527.065,539527.0
+2025,South Africa,480,Mauritius,True,737507.021,yearly figure,64187377.72,737510.296,737507.0
+2025,South Africa,490,"Other Asia, nes",True,2609419.433,yearly figure,218181048.41,2609419.433,2609419.0
+2025,South Africa,504,Morocco,True,2298180.0,yearly figure,181372559.67,2298180.0,2163625.0
+2025,South Africa,508,Mozambique,True,1522801.442,yearly figure,88494031.21,1522801.441,814298.637
+2025,South Africa,512,Oman,True,623.67,yearly figure,218506.34,623.67,
+2025,South Africa,516,Namibia,True,2477.523,yearly figure,469599.67,2477.522,
+2025,South Africa,528,Netherlands,True,2371379.206,yearly figure,201828388.26,2371379.206,2370439.215
+2025,South Africa,554,New Zealand,True,78.075,yearly figure,39684.74,78.075,
+2025,South Africa,566,Nigeria,True,146.497,yearly figure,43471.38,146.497,
+2025,South Africa,586,Pakistan,True,5247138.0,yearly figure,395334374.96,5247138.0,4657777.0
+2025,South Africa,598,Papua New Guinea,True,0.001,yearly figure,0.29,0.001,
+2025,South Africa,616,Poland,True,77302.03,yearly figure,5550990.29,77302.03,77302.0
+2025,South Africa,642,Romania,True,33000.0,yearly figure,2976747.67,33000.0,33000.0
+2025,South Africa,654,Saint Helena,True,0.62,yearly figure,591.79,0.62,
+2025,South Africa,682,Saudi Arabia,True,1509.883,yearly figure,291559.09,1509.883,
+2025,South Africa,686,Senegal,True,840655.0,yearly figure,60318791.38,840655.0,674863.0
+2025,South Africa,690,Seychelles,True,23.04,yearly figure,9902.92,23.04,
+2025,South Africa,699,India,True,32079107.998,yearly figure,2284225323.67,32079131.398,30919182.565
+2025,South Africa,704,Viet Nam,True,2112396.0,yearly figure,131026542.15,2112396.0,1739266.0
+2025,South Africa,716,Zimbabwe,True,41.241,yearly figure,45337.67,41.241,
+2025,South Africa,724,Spain,True,141272.446,yearly figure,24960904.01,141272.446,278.2
+2025,South Africa,748,Eswatini,True,127538.62,yearly figure,11920871.57,127538.621,5311.697
+2025,South Africa,752,Sweden,True,1723.05,yearly figure,959175.89,1723.05,
+2025,South Africa,757,Switzerland,True,2208910.274,yearly figure,135285635.33,2208910.274,1446557.954
+2025,South Africa,764,Thailand,True,88450.203,yearly figure,5003922.27,88450.203,54678.0
+2025,South Africa,784,United Arab Emirates,True,1594318.389,yearly figure,115421550.14,1594318.389,1506934.261
+2025,South Africa,792,Türkiye,True,418007.0,yearly figure,30715340.81,418007.0,418007.0
+2025,South Africa,804,Ukraine,True,31875.738,yearly figure,3544990.25,31875.738,
+2025,South Africa,826,United Kingdom,True,290016.828,yearly figure,24131568.39,290016.828,219204.0
+2025,South Africa,834,United Rep. of Tanzania,True,10.312,yearly figure,4804.44,10.312,
+2025,South Africa,839,Special Categories,False,1759.64,yearly figure,97641.29,1759.64,
+2025,South Africa,842,USA,True,115942.042,yearly figure,8456730.31,115942.041,115942.0
+2025,South Africa,887,Yemen,True,560928.0,yearly figure,41780812.69,560928.0,482078.0
+2025,South Africa,894,Zambia,True,7.854,yearly figure,8324.03,7.854,

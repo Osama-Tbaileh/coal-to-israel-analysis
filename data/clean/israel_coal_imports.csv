@@ -1,0 +1,55 @@
+year,partner_code,partner,is_country,tonnes,value_usd,weight_reported,weight_estimated,source
+2019,0,World,False,5896718.45,617682000.0,True,True,D_israel_imports/2019.json
+2019,156,China,True,3546.39,462000.0,True,True,D_israel_imports/2019.json
+2019,276,Germany,True,48.78,8000.0,True,True,D_israel_imports/2019.json
+2019,643,Russian Federation,True,402.232,68000.0,True,True,D_israel_imports/2019.json
+2019,757,Switzerland,True,314.47,40000.0,True,True,D_israel_imports/2019.json
+2019,837,Bunkers,False,5892406.579,617104000.0,True,True,D_israel_imports/2019.json
+2020,0,World,False,5730108.78,453114000.0,True,True,D_israel_imports/2020.json
+2020,156,China,True,7572.435,763000.0,True,True,D_israel_imports/2020.json
+2020,196,Cyprus,True,113.932,19000.0,True,True,D_israel_imports/2020.json
+2020,276,Germany,True,83.95,14000.0,True,True,D_israel_imports/2020.json
+2020,360,Indonesia,True,51.28,5000.0,True,True,D_israel_imports/2020.json
+2020,616,Poland,True,10.256,1000.0,True,True,D_israel_imports/2020.json
+2020,804,Ukraine,True,16.935,4000.0,True,True,D_israel_imports/2020.json
+2020,899,"Areas, nes",False,5722259.992,452308000.0,True,True,D_israel_imports/2020.json
+2021,0,World,False,6543843.724,759592000.0,True,True,D_israel_imports/2021.json
+2021,156,China,True,5723.48,744000.0,True,True,D_israel_imports/2021.json
+2021,276,Germany,True,194.292,34000.0,True,True,D_israel_imports/2021.json
+2021,344,"China, Hong Kong SAR",True,2548.655,446000.0,True,True,D_israel_imports/2021.json
+2021,400,Jordan,True,97.146,17000.0,True,True,D_israel_imports/2021.json
+2021,710,South Africa,True,17.143,3000.0,True,True,D_israel_imports/2021.json
+2021,792,Türkiye,True,188.578,33000.0,True,True,D_israel_imports/2021.json
+2021,899,"Areas, nes",False,6535074.43,758315000.0,True,True,D_israel_imports/2021.json
+2022,0,World,False,7600528.251,1979711000.0,True,True,D_israel_imports/2022.json
+2022,156,China,True,995.639,293000.0,True,True,D_israel_imports/2022.json
+2022,276,Germany,True,19.872,7000.0,True,True,D_israel_imports/2022.json
+2022,344,"China, Hong Kong SAR",True,400.288,141000.0,True,True,D_israel_imports/2022.json
+2022,360,Indonesia,True,52.137,17000.0,True,True,D_israel_imports/2022.json
+2022,643,Russian Federation,True,22.711,8000.0,True,True,D_israel_imports/2022.json
+2022,710,South Africa,True,34.067,12000.0,True,True,D_israel_imports/2022.json
+2022,792,Türkiye,True,1974.47,689000.0,True,True,D_israel_imports/2022.json
+2022,826,United Kingdom,True,102.201,36000.0,True,True,D_israel_imports/2022.json
+2022,899,"Areas, nes",False,7596926.865,1978508000.0,True,True,D_israel_imports/2022.json
+2023,0,World,False,4442037.246,826327000.0,True,True,D_israel_imports/2023.json
+2023,156,China,True,5111.305,1801000.0,True,True,D_israel_imports/2023.json
+2023,344,"China, Hong Kong SAR",True,179.443,74000.0,True,True,D_israel_imports/2023.json
+2023,360,Indonesia,True,349.628,83000.0,True,True,D_israel_imports/2023.json
+2023,710,South Africa,True,24.249,10000.0,True,True,D_israel_imports/2023.json
+2023,784,United Arab Emirates,True,237.64,98000.0,True,True,D_israel_imports/2023.json
+2023,792,Türkiye,True,114.109,36000.0,True,True,D_israel_imports/2023.json
+2023,837,Bunkers,False,4436020.873,824225000.0,True,True,D_israel_imports/2023.json
+2024,0,World,False,4011012.305,589977000.0,True,True,D_israel_imports/2024.json
+2024,156,China,True,2507.226,1073000.0,True,True,D_israel_imports/2024.json
+2024,344,"China, Hong Kong SAR",True,647.403,233000.0,True,True,D_israel_imports/2024.json
+2024,643,Russian Federation,True,380.662,137000.0,True,True,D_israel_imports/2024.json
+2024,699,India,True,2.779,1000.0,True,True,D_israel_imports/2024.json
+2024,784,United Arab Emirates,True,180.606,65000.0,True,True,D_israel_imports/2024.json
+2024,792,Türkiye,True,197.277,71000.0,True,True,D_israel_imports/2024.json
+2024,899,"Areas, nes",False,4007096.354,588397000.0,True,True,D_israel_imports/2024.json
+2025,0,World,False,2544231.15,343285000.0,True,True,D_israel_imports/2025.json
+2025,156,China,True,788.269,569000.0,True,True,D_israel_imports/2025.json
+2025,344,"China, Hong Kong SAR",True,31.49,11000.0,True,True,D_israel_imports/2025.json
+2025,643,Russian Federation,True,976.203,341000.0,True,True,D_israel_imports/2025.json
+2025,710,South Africa,True,25.765,9000.0,True,True,D_israel_imports/2025.json
+2025,899,"Areas, nes",False,2542409.423,342355000.0,True,True,D_israel_imports/2025.json
